@@ -15,9 +15,26 @@ import { conversations as conversationsCore } from "./conversations.mjs";
 import { conversationsBatch1 } from "./conversations-batch1.mjs";
 import { conversationsBatch2 } from "./conversations-batch2.mjs";
 import { conversationsBatch3 } from "./conversations-batch3.mjs";
+import { conversationsBatch4 } from "./conversations-batch4.mjs";
+import { conversationsBatch5 } from "./conversations-batch5.mjs";
+import { conversationsBatch6 } from "./conversations-batch6.mjs";
+import { conversationsBatch7 } from "./conversations-batch7.mjs";
+import { conversationsBatch8 } from "./conversations-batch8.mjs";
+import { conversationsBatch9 } from "./conversations-batch9.mjs";
 
 // Gộp các lô hội thoại: mỗi lô nằm ở file riêng để dễ rà soát từng đợt; key phải duy nhất trên toàn bộ.
-const conversations = [...conversationsCore, ...conversationsBatch1, ...conversationsBatch2, ...conversationsBatch3];
+const conversations = [
+  ...conversationsCore,
+  ...conversationsBatch1,
+  ...conversationsBatch2,
+  ...conversationsBatch3,
+  ...conversationsBatch4,
+  ...conversationsBatch5,
+  ...conversationsBatch6,
+  ...conversationsBatch7,
+  ...conversationsBatch8,
+  ...conversationsBatch9,
+];
 import { lessons } from "./lessons.mjs";
 import { icons } from "./icons.mjs";
 
