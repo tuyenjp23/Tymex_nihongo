@@ -67,6 +67,8 @@ export const CONVERSATION_CATEGORIES = [
   "email",
   "keigo",
   "casual",
+  "it-dev",
+  "fintech",
 ] as const;
 export type ConversationCategory = (typeof CONVERSATION_CATEGORIES)[number];
 
@@ -85,4 +87,6 @@ export const CONVERSATION_CATEGORY_LABELS: Record<ConversationCategory, string> 
   email: "Email công việc",
   keigo: "Kính ngữ & cách nói lịch sự",
   casual: "Thân mật & rút gọn",
+  "it-dev": "IT: review code, báo lỗi, sprint",
+  fintech: "Fintech: KYC, giao dịch, tuân thủ",
 };
