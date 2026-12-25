@@ -72,6 +72,19 @@ export const CONVERSATION_CATEGORIES = [
 ] as const;
 export type ConversationCategory = (typeof CONVERSATION_CATEGORIES)[number];
 
+/** 7 nhóm hội thoại công sở (NANG-CAP-NIHONGO-COMPASS.md mục 3.1). Nhóm IT gồm cả Fintech. */
+export const CONVERSATION_GROUPS = ["basic", "horenso", "meeting", "comms", "client", "life", "it"] as const;
+export type ConversationGroup = (typeof CONVERSATION_GROUPS)[number];
+export const CONVERSATION_GROUP_LABELS: Record<ConversationGroup, string> = {
+  basic: "Cơ bản công sở",
+  horenso: "Báo – liên – tương",
+  meeting: "Họp hành",
+  comms: "Điện thoại & email",
+  client: "Khách hàng",
+  life: "Đời sống công sở",
+  it: "IT & Fintech",
+};
+
 export const CONVERSATION_CATEGORY_LABELS: Record<ConversationCategory, string> = {
   workplace: "Giao tiếp nơi làm việc",
   "boss-colleague": "Với cấp trên & đồng nghiệp",

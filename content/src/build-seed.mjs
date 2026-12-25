@@ -21,6 +21,9 @@ import { conversationsBatch6 } from "./conversations-batch6.mjs";
 import { conversationsBatch7 } from "./conversations-batch7.mjs";
 import { conversationsBatch8 } from "./conversations-batch8.mjs";
 import { conversationsBatch9 } from "./conversations-batch9.mjs";
+import { conversationsBatch10 } from "./conversations-batch10.mjs";
+import { conversationGroups, conversationTopics } from "./conversation-topics.mjs";
+import { conversationQuizzes } from "./conversation-quizzes.mjs";
 
 // Gộp các lô hội thoại: mỗi lô nằm ở file riêng để dễ rà soát từng đợt; key phải duy nhất trên toàn bộ.
 const conversations = [
@@ -34,6 +37,7 @@ const conversations = [
   ...conversationsBatch7,
   ...conversationsBatch8,
   ...conversationsBatch9,
+  ...conversationsBatch10,
 ];
 import { lessons } from "./lessons.mjs";
 import { icons } from "./icons.mjs";
@@ -279,9 +283,33 @@ const quizSetRecords = quizSets.map((s) => {
 
 // ───────── Hội thoại ─────────
 dup(conversations.map((c) => c.key), "key hội thoại");
+// Nhóm/chủ đề: mỗi hội thoại thuộc tối đa một chủ đề; mọi key trong bảng phải có thật (tránh gán nhầm âm thầm).
+const conversationKeys = new Set(conversations.map((c) => c.key));
+const topicOf = new Map();
+for (const t of conversationTopics) {
+  if (!conversationGroups.includes(t.group)) fail(`Chủ đề ${t.topic}: nhóm lạ ${t.group}`);
+  for (const k of t.members) {
+    if (!conversationKeys.has(k)) fail(`Chủ đề ${t.topic}: không có hội thoại ${k}`);
+    if (topicOf.has(k)) fail(`Hội thoại ${k} nằm trong hai chủ đề`);
+    topicOf.set(k, t);
+  }
+}
+dup(conversationTopics.map((t) => t.topic), "chủ đề");
+for (const k of Object.keys(conversationQuizzes)) if (!conversationKeys.has(k)) fail(`Quiz: không có hội thoại ${k}`);
 const conversationRecords = conversations.map((c) => {
   const { key, ...rest } = c;
-  return { id: `c-${key}`, ...rest, tags: [], ...prov() };
+  const t = topicOf.get(key);
+  // Thời lượng ước lượng (đọc + nghe lặp), kẹp trong 5–10 phút theo mục tiêu học ngắn; không phải số đo thật.
+  const minutes = Math.min(10, Math.max(5, Math.round(c.lines.length * 0.8 + 2)));
+  return {
+    id: `c-${key}`,
+    ...rest,
+    ...(t ? { group: t.group, topic: t.topic, topic_title: t.title } : {}),
+    minutes,
+    ...(conversationQuizzes[key] ? { quiz: conversationQuizzes[key] } : {}),
+    tags: [],
+    ...prov(),
+  };
 });
 
 // ───────── Bài học ─────────

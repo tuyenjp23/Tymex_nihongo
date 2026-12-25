@@ -10,7 +10,9 @@ import { Drills } from "@/components/conversation/drills";
 import { Roleplay } from "@/components/conversation/roleplay";
 import { Tabs } from "@/components/ui/tabs";
 import { SpeakButton } from "@/components/content/speak-button";
-import { CONVERSATION_CATEGORY_LABELS } from "@/lib/types";
+import { Shadowing } from "@/components/conversation/shadowing";
+import { ConversationQuiz } from "@/components/conversation/quiz";
+import { CONVERSATION_CATEGORY_LABELS, CONVERSATION_GROUP_LABELS, type ConversationGroup } from "@/lib/types";
 import { POLITENESS_LABELS } from "@/lib/schemas";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
@@ -110,8 +112,10 @@ export default async function ConversationDetail({ params }: { params: Promise<{
         </div>
       ),
     },
+    { id: "shadow", label: "Nghe & lặp lại", content: <Shadowing lines={c.lines} /> },
     ...(c.roleplay.length > 0 ? [{ id: "roleplay", label: "Nhập vai", content: <Roleplay turns={c.roleplay} /> }] : []),
     ...(c.drills.length > 0 ? [{ id: "drills", label: "Luyện phản xạ", content: <Section title="Luyện phản xạ" id="dr"><Drills drills={c.drills} /></Section> }] : []),
+    ...(c.quiz && c.quiz.length > 0 ? [{ id: "quiz", label: "Kiểm tra", content: <ConversationQuiz items={c.quiz} /> }] : []),
   ];
 
   return (
@@ -121,6 +125,9 @@ export default async function ConversationDetail({ params }: { params: Promise<{
         eyebrow={
           <span className="flex flex-wrap items-center gap-2">
             <LevelBadge level={c.level_hint} />
+            {c.group ? <Badge>{CONVERSATION_GROUP_LABELS[c.group as ConversationGroup]}</Badge> : null}
+            {c.topic_title ? <Badge>{c.topic_title}</Badge> : null}
+            {c.minutes ? <Badge>~{c.minutes} phút</Badge> : null}
             <Badge>{CONVERSATION_CATEGORY_LABELS[c.category]}</Badge>
             <Badge>{POLITENESS_LABELS[c.politeness]}</Badge>
           </span>

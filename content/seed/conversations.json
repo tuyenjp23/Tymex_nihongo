@@ -161,6 +161,10 @@
       }
     ],
     "references": [],
+    "group": "basic",
+    "topic": "chao-hoi-ngay-moi",
+    "topic_title": "Chào hỏi & ngày đầu đi làm",
+    "minutes": 5,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -330,6 +334,10 @@
       }
     ],
     "references": [],
+    "group": "horenso",
+    "topic": "bao-cao-tien-do",
+    "topic_title": "Báo cáo tiến độ",
+    "minutes": 7,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -518,6 +526,10 @@
       }
     ],
     "references": [],
+    "group": "comms",
+    "topic": "hen-lich-dien-thoai",
+    "topic_title": "Hẹn lịch qua điện thoại",
+    "minutes": 8,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -687,6 +699,10 @@
       }
     ],
     "references": [],
+    "group": "basic",
+    "topic": "nho-va-tu-choi",
+    "topic_title": "Nhờ vả & từ chối khéo",
+    "minutes": 8,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -815,6 +831,69 @@
       }
     ],
     "references": [],
+    "group": "basic",
+    "topic": "xin-loi-den-muon",
+    "topic_title": "Xin lỗi vì đến muộn",
+    "minutes": 5,
+    "quiz": [
+      {
+        "question_vi": "Bạn đến muộn 10 phút. Câu xin lỗi phù hợp nhất với trưởng phòng là?",
+        "options": [
+          {
+            "ja": "遅れてすみません。",
+            "vi": "Xin lỗi vì đến muộn."
+          },
+          {
+            "ja": "遅れてごめん。",
+            "vi": "Xin lỗi nha (thân mật)."
+          },
+          {
+            "ja": "遅れません。",
+            "vi": "Tôi không đến muộn."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Với cấp trên nên dùng 「遅れてすみません」; 「ごめん」 là cách nói thân mật, không phù hợp."
+      },
+      {
+        "question_vi": "Câu nào cam kết để không tái diễn?",
+        "options": [
+          {
+            "ja": "次から気をつけます。",
+            "vi": "Lần sau tôi sẽ chú ý."
+          },
+          {
+            "ja": "もう何もできません。",
+            "vi": "Tôi không thể làm gì nữa."
+          },
+          {
+            "ja": "知りません。",
+            "vi": "Tôi không biết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「次から気をつけます」 là lời hứa ngắn gọn, đúng khi xin lỗi."
+      },
+      {
+        "question_vi": "「すみません」 có thể dùng để làm gì?",
+        "options": [
+          {
+            "ja": "すみません。",
+            "vi": "Xin lỗi, hoặc gọi người khác khi cần."
+          },
+          {
+            "ja": "ありがとう。",
+            "vi": "Cảm ơn."
+          },
+          {
+            "ja": "お願いします。",
+            "vi": "Nhờ anh/chị giúp."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「すみません」 dùng để xin lỗi; cũng dùng để gọi người khác khi cần."
+      }
+    ],
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -987,6 +1066,69 @@
       }
     ],
     "references": [],
+    "group": "meeting",
+    "topic": "hop-nhom",
+    "topic_title": "Họp nhóm & báo tiến độ trong họp",
+    "minutes": 6,
+    "quiz": [
+      {
+        "question_vi": "Mở đầu phần báo tiến độ trong họp, câu nào phù hợp?",
+        "options": [
+          {
+            "ja": "現状を簡単にご報告します。",
+            "vi": "Tôi xin báo ngắn gọn tình hình hiện tại."
+          },
+          {
+            "ja": "現状を食べます。",
+            "vi": "Tôi sẽ ăn tình hình."
+          },
+          {
+            "ja": "現状はありません。",
+            "vi": "Không có tình hình."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「ご報告します」 là cách mở đầu báo cáo trong họp."
+      },
+      {
+        "question_vi": "Chưa rõ một điểm, nên trả lời thế nào?",
+        "options": [
+          {
+            "ja": "その点は確認してからご連絡します。",
+            "vi": "Điểm đó tôi sẽ xác nhận rồi liên lạc lại."
+          },
+          {
+            "ja": "分かりません、以上です。",
+            "vi": "Tôi không biết, hết."
+          },
+          {
+            "ja": "何もしません。",
+            "vi": "Tôi sẽ không làm gì."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Hứa xác nhận và phản hồi lại là cách trả lời lịch sự, không bỏ lửng."
+      },
+      {
+        "question_vi": "Khi điều phối họp, câu nào mời anh Tanaka phát biểu?",
+        "options": [
+          {
+            "ja": "田中さん、お願いします。",
+            "vi": "Anh Tanaka, mời anh."
+          },
+          {
+            "ja": "田中さん、ごめんなさい。",
+            "vi": "Anh Tanaka, xin lỗi."
+          },
+          {
+            "ja": "田中さん、いただきます。",
+            "vi": "Anh Tanaka, xin mời (ăn)."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「〜さん、お願いします」 là cách mời người khác nói trong cuộc họp."
+      }
+    ],
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1151,6 +1293,10 @@
       }
     ],
     "references": [],
+    "group": "life",
+    "topic": "goi-mon",
+    "topic_title": "Gọi món",
+    "minutes": 7,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1279,6 +1425,10 @@
       }
     ],
     "references": [],
+    "group": "life",
+    "topic": "kham-suc-khoe",
+    "topic_title": "Khám sức khỏe & phòng khám",
+    "minutes": 6,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1421,6 +1571,10 @@
       }
     ],
     "references": [],
+    "group": "life",
+    "topic": "ban-be-cuoi-tuan",
+    "topic_title": "Bạn bè & cuối tuần",
+    "minutes": 7,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1549,6 +1703,10 @@
       }
     ],
     "references": [],
+    "group": "life",
+    "topic": "hoi-duong",
+    "topic_title": "Hỏi đường & đi lại",
+    "minutes": 6,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1667,6 +1825,10 @@
       }
     ],
     "references": [],
+    "group": "comms",
+    "topic": "email-theo-doi",
+    "topic_title": "Email hỏi thanh toán & tài liệu",
+    "minutes": 5,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1795,6 +1957,10 @@
       }
     ],
     "references": [],
+    "group": "client",
+    "topic": "chao-khach",
+    "topic_title": "Tiếp khách đến văn phòng",
+    "minutes": 5,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -1918,6 +2084,10 @@
       }
     ],
     "references": [],
+    "group": "life",
+    "topic": "noi-chuyen-than-mat",
+    "topic_title": "Nói chuyện thân mật",
+    "minutes": 5,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -2077,6 +2247,10 @@
       }
     ],
     "references": [],
+    "group": "life",
+    "topic": "mua-sam",
+    "topic_title": "Mua sắm & đổi trả",
+    "minutes": 7,
     "tags": [],
     "origin": "ai_generated",
     "status": "ai_generated",
@@ -2231,6 +2405,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "doi-lich-hop",
+    "topic_title": "Đổi lịch họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -2369,6 +2547,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-cao-tien-do",
+    "topic_title": "Báo cáo tiến độ",
+    "minutes": 7,
+    "quiz": [
+      {
+        "question_vi": "Muốn nói 'đã làm được 60%', câu nào đúng?",
+        "options": [
+          {
+            "ja": "現在、六十パーセントまで進んでいます。",
+            "vi": "Hiện đã tiến được 60%."
+          },
+          {
+            "ja": "六十パーセントを食べました。",
+            "vi": "Tôi đã ăn 60%."
+          },
+          {
+            "ja": "六十パーセントが好きです。",
+            "vi": "Tôi thích 60%."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「〜まで進んでいます」 diễn đạt tiến độ; các câu còn lại sai nghĩa."
+      },
+      {
+        "question_vi": "Có nguy cơ trễ hạn, nên nói thế nào?",
+        "options": [
+          {
+            "ja": "遅れそうなので、先にご相談させてください。",
+            "vi": "Có thể sẽ trễ, nên xin bàn trước."
+          },
+          {
+            "ja": "できません。終わりです。",
+            "vi": "Không làm được. Hết rồi."
+          },
+          {
+            "ja": "知りません。",
+            "vi": "Tôi không biết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Báo sớm rủi ro và xin ý kiến trước là nguyên tắc 報連相."
+      },
+      {
+        "question_vi": "Muốn nói 'đúng kế hoạch', chọn?",
+        "options": [
+          {
+            "ja": "予定どおり進んでいます。",
+            "vi": "Đang tiến hành đúng kế hoạch."
+          },
+          {
+            "ja": "予定を食べました。",
+            "vi": "Tôi đã ăn kế hoạch."
+          },
+          {
+            "ja": "予定がありません。",
+            "vi": "Không có kế hoạch."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「予定どおり」 nghĩa là đúng như kế hoạch."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -2512,6 +2753,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-cham-tien-do",
+    "topic_title": "Báo chậm tiến độ & xin lùi hạn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -2655,6 +2900,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "hop-nhom",
+    "topic_title": "Họp nhóm & báo tiến độ trong họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -2793,6 +3042,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "bien-ban-hop",
+    "topic_title": "Biên bản & phân công sau họp",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -2936,6 +3189,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "dien-thoai-nhan-cuoc",
+    "topic_title": "Nhận cuộc gọi",
+    "minutes": 8,
+    "quiz": [
+      {
+        "question_vi": "Người gọi hỏi 'Anh Tanaka có ở đó không?' nhưng anh ấy đang ra ngoài. Trả lời lịch sự?",
+        "options": [
+          {
+            "ja": "ただいま席を外しております。",
+            "vi": "Hiện anh ấy đang rời chỗ ạ."
+          },
+          {
+            "ja": "いません、以上。",
+            "vi": "Không có, hết."
+          },
+          {
+            "ja": "知りません。",
+            "vi": "Tôi không biết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「席を外しております」 là cách nói lịch sự khi người cần gặp vắng mặt."
+      },
+      {
+        "question_vi": "Muốn hỏi tên người gọi, nói thế nào?",
+        "options": [
+          {
+            "ja": "恐れ入りますが、お名前をお伺いできますか。",
+            "vi": "Xin lỗi, cho tôi xin tên anh/chị được không ạ?"
+          },
+          {
+            "ja": "名前は？",
+            "vi": "Tên gì?"
+          },
+          {
+            "ja": "誰ですか。",
+            "vi": "Ai vậy?"
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「お伺いできますか」 là cách hỏi lịch sự nhất khi gọi điện."
+      },
+      {
+        "question_vi": "Muốn ghi lại lời nhắn, câu nào?",
+        "options": [
+          {
+            "ja": "伝言を承りましょうか。",
+            "vi": "Tôi có thể nhận lời nhắn không ạ?"
+          },
+          {
+            "ja": "伝言を食べましょうか。",
+            "vi": "Chúng ta ăn lời nhắn nhé?"
+          },
+          {
+            "ja": "伝言はありません。",
+            "vi": "Không có lời nhắn."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「承りましょうか」 là cách lịch sự để đề nghị nhận lời nhắn."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3079,6 +3395,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "hen-lich-dien-thoai",
+    "topic_title": "Hẹn lịch qua điện thoại",
+    "minutes": 8,
+    "quiz": [
+      {
+        "question_vi": "Muốn hẹn lịch làm việc qua điện thoại, câu nào lịch sự?",
+        "options": [
+          {
+            "ja": "来週の打ち合わせのお日にちを相談させていただけますか。",
+            "vi": "Có thể bàn về ngày họp tuần sau được không ạ?"
+          },
+          {
+            "ja": "来週、会いましょう。",
+            "vi": "Tuần sau gặp nhé."
+          },
+          {
+            "ja": "来週はだめです。",
+            "vi": "Tuần sau không được."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「相談させていただけますか」 là cách mở đầu hẹn lịch lịch sự."
+      },
+      {
+        "question_vi": "Khách hỏi 'Thứ Năm được không?' nhưng bạn chưa chắc. Trả lời?",
+        "options": [
+          {
+            "ja": "少々お待ちいただけますか、確認いたします。",
+            "vi": "Xin anh/chị chờ một chút, tôi xác nhận ạ."
+          },
+          {
+            "ja": "いいえ、だめです。",
+            "vi": "Không, không được."
+          },
+          {
+            "ja": "わかりません。",
+            "vi": "Tôi không biết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Xin chờ và xác nhận lại là cách xử lý lịch sự khi chưa chắc."
+      },
+      {
+        "question_vi": "Cuối cuộc gọi hẹn lịch, nên nói gì?",
+        "options": [
+          {
+            "ja": "では、よろしくお願いいたします。",
+            "vi": "Vậy, mong anh/chị giúp đỡ ạ."
+          },
+          {
+            "ja": "じゃあね。",
+            "vi": "Thôi nhé."
+          },
+          {
+            "ja": "さようなら、以上。",
+            "vi": "Tạm biệt, hết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Kết thúc bằng lời cảm ơn và mong được giúp đỡ là phép lịch sự."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3217,6 +3596,7 @@
     ],
     "references": [],
     "tags": [],
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3360,6 +3740,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "nho-va-tu-choi",
+    "topic_title": "Nhờ vả & từ chối khéo",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3493,6 +3877,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "cam-on-dong-nghiep",
+    "topic_title": "Cảm ơn cấp trên & đồng nghiệp",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3621,6 +4009,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "cam-on-dong-nghiep",
+    "topic_title": "Cảm ơn cấp trên & đồng nghiệp",
+    "minutes": 5,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3749,6 +4141,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "chao-hoi-ngay-moi",
+    "topic_title": "Chào hỏi & ngày đầu đi làm",
+    "minutes": 5,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -3882,6 +4278,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "an-trua",
+    "topic_title": "Rủ đi ăn trưa",
+    "minutes": 6,
+    "quiz": [
+      {
+        "question_vi": "Rủ đồng nghiệp đi ăn trưa, câu lịch sự nhất?",
+        "options": [
+          {
+            "ja": "よかったら、一緒にお昼どうですか。",
+            "vi": "Nếu được thì đi ăn trưa cùng không?"
+          },
+          {
+            "ja": "昼飯行くぞ。",
+            "vi": "Đi ăn trưa không?"
+          },
+          {
+            "ja": "昼ごはんを食べる？",
+            "vi": "Ăn cơm trưa không?"
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「よかったら〜どうですか」 là cách rủ nhẹ nhàng, lịch sự."
+      },
+      {
+        "question_vi": "Muốn từ chối khéo lời rủ ăn trưa, nên?",
+        "options": [
+          {
+            "ja": "ごめんなさい、今日は弁当があります。",
+            "vi": "Xin lỗi, hôm nay tôi có cơm hộp rồi."
+          },
+          {
+            "ja": "行かない。",
+            "vi": "Không đi."
+          },
+          {
+            "ja": "知らない。",
+            "vi": "Không biết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Từ chối kèm lý do và lời xin lỗi nhẹ nhàng."
+      },
+      {
+        "question_vi": "Đáp lại 'lần sau đi nhé' một cách tự nhiên?",
+        "options": [
+          {
+            "ja": "はい、ぜひ。",
+            "vi": "Vâng, nhất định ạ."
+          },
+          {
+            "ja": "いいえ、だめ。",
+            "vi": "Không, không được."
+          },
+          {
+            "ja": "知りません。",
+            "vi": "Tôi không biết."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「ぜひ」 thể hiện sự đồng ý nhiệt tình."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4020,6 +4479,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "xin-nghi",
+    "topic_title": "Xin nghỉ phép & nghỉ ốm",
+    "minutes": 7,
+    "quiz": [
+      {
+        "question_vi": "Xin nghỉ phép với trưởng nhóm, câu mở đầu phù hợp?",
+        "options": [
+          {
+            "ja": "来週の金曜日に休暇をいただきたいのですが。",
+            "vi": "Tôi muốn xin nghỉ phép thứ Sáu tuần sau ạ."
+          },
+          {
+            "ja": "来週の金曜日は休みです。",
+            "vi": "Thứ Sáu tuần sau tôi nghỉ."
+          },
+          {
+            "ja": "休みを食べます。",
+            "vi": "Tôi ăn ngày nghỉ."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「いただきたいのですが」 là cách xin phép mềm mại, lịch sự."
+      },
+      {
+        "question_vi": "Muốn nghỉ gấp vì việc riêng, nên làm gì đầu tiên?",
+        "options": [
+          {
+            "ja": "すぐに上司へ連絡する。",
+            "vi": "Báo ngay cho cấp trên."
+          },
+          {
+            "ja": "何も言わず休む。",
+            "vi": "Nghỉ mà không nói gì."
+          },
+          {
+            "ja": "次の日に言う。",
+            "vi": "Nói vào ngày hôm sau."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Báo sớm nhất có thể là điều cơ bản khi nghỉ đột xuất."
+      },
+      {
+        "question_vi": "Câu 「お手数をおかけします」 dùng khi nào?",
+        "options": [
+          {
+            "ja": "お手数をおかけします。",
+            "vi": "Xin lỗi vì đã làm phiền / nhờ vả người khác."
+          },
+          {
+            "ja": "おはようございます。",
+            "vi": "Chào buổi sáng."
+          },
+          {
+            "ja": "ありがとうございました。",
+            "vi": "Cảm ơn (đã giúp)."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Đây là lời xin lỗi lịch sự khi nhờ người khác phải làm thêm việc."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4129,6 +4651,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "chao-hoi-ngay-moi",
+    "topic_title": "Chào hỏi & ngày đầu đi làm",
+    "minutes": 5,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4262,6 +4788,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "an-trua",
+    "topic_title": "Rủ đi ăn trưa",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4395,6 +4925,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "xin-nghi",
+    "topic_title": "Xin nghỉ phép & nghỉ ốm",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4533,6 +5067,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "mua-sam",
+    "topic_title": "Mua sắm & đổi trả",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4666,6 +5204,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "xin-loi-den-muon",
+    "topic_title": "Xin lỗi vì đến muộn",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4804,6 +5346,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "cam-on-khach",
+    "topic_title": "Cảm ơn khách hàng",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -4937,6 +5483,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "tiec-cong-ty",
+    "topic_title": "Tiệc công ty",
+    "minutes": 6,
+    "quiz": [
+      {
+        "question_vi": "Hỏi đồng nghiệp có đi tiệc không, cách nói phù hợp?",
+        "options": [
+          {
+            "ja": "今週の金曜日、飲み会があるんですが、来られますか。",
+            "vi": "Thứ Sáu này có tiệc, anh/chị đến được không ạ?"
+          },
+          {
+            "ja": "金曜日に飲みに行くよ。",
+            "vi": "Thứ Sáu đi nhậu nhé."
+          },
+          {
+            "ja": "飲み会はありません。",
+            "vi": "Không có tiệc."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「来られますか」 là cách hỏi lịch sự về việc có tham dự hay không."
+      },
+      {
+        "question_vi": "Muốn nhận lời tham gia tiệc công ty, câu nào?",
+        "options": [
+          {
+            "ja": "ぜひ参加させてください。",
+            "vi": "Xin cho tôi tham gia ạ."
+          },
+          {
+            "ja": "参加しません。",
+            "vi": "Tôi không tham gia."
+          },
+          {
+            "ja": "飲み会は嫌いです。",
+            "vi": "Tôi ghét tiệc."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「参加させてください」 là cách nhận lời lịch sự và khiêm tốn."
+      },
+      {
+        "question_vi": "Không uống được rượu, nên nói thế nào?",
+        "options": [
+          {
+            "ja": "お酒が苦手なので、ソフトドリンクでもいいですか。",
+            "vi": "Tôi không uống được rượu, nước ngọt được không ạ?"
+          },
+          {
+            "ja": "酒は飲みません、以上。",
+            "vi": "Không uống rượu, hết."
+          },
+          {
+            "ja": "酒が好きです。",
+            "vi": "Tôi thích rượu."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Nói rõ lý do và hỏi lựa chọn thay thế là cách lịch sự nhất."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5070,6 +5679,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "chao-khach",
+    "topic_title": "Tiếp khách đến văn phòng",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5203,6 +5816,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "doi-lich-hop",
+    "topic_title": "Đổi lịch họp",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5331,6 +5948,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-theo-doi",
+    "topic_title": "Email hỏi thanh toán & tài liệu",
+    "minutes": 5,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5464,6 +6085,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "nho-va-tu-choi",
+    "topic_title": "Nhờ vả & từ chối khéo",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5597,6 +6222,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "gop-y-huong-dan",
+    "topic_title": "Nhận góp ý & hướng dẫn",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5735,6 +6364,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "xin-y-kien",
+    "topic_title": "Xin ý kiến cấp trên",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -5873,6 +6506,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "goi-mon",
+    "topic_title": "Gọi món",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6006,6 +6643,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "hoi-duong",
+    "topic_title": "Hỏi đường & đi lại",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6144,6 +6785,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "mua-sam",
+    "topic_title": "Mua sắm & đổi trả",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6272,6 +6917,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "sinh-nhat-tro-choi",
+    "topic_title": "Sinh nhật & trò chơi nhóm",
+    "minutes": 5,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6415,6 +7064,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-cao-tien-do",
+    "topic_title": "Báo cáo tiến độ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6553,6 +7206,7 @@
     ],
     "references": [],
     "tags": [],
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6696,6 +7350,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-su-co",
+    "topic_title": "Báo sự cố",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6844,6 +7502,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-su-co",
+    "topic_title": "Báo sự cố",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -6987,6 +7649,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "xin-y-kien",
+    "topic_title": "Xin ý kiến cấp trên",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -7125,6 +7791,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "xin-y-kien",
+    "topic_title": "Xin ý kiến cấp trên",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -7268,6 +7938,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "chuan-bi-hop",
+    "topic_title": "Chuẩn bị tài liệu trước họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -7416,6 +8090,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "chuan-bi-hop",
+    "topic_title": "Chuẩn bị tài liệu trước họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -7563,6 +8241,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "bien-ban-hop",
+    "topic_title": "Biên bản & phân công sau họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -7711,6 +8393,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "bien-ban-hop",
+    "topic_title": "Biên bản & phân công sau họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -7854,6 +8540,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-cham-tien-do",
+    "topic_title": "Báo chậm tiến độ & xin lùi hạn",
+    "minutes": 8,
+    "quiz": [
+      {
+        "question_vi": "Cách xin lùi hạn lịch sự là?",
+        "options": [
+          {
+            "ja": "期限を延ばしていただけないでしょうか。",
+            "vi": "Có thể lùi hạn cho tôi được không ạ?"
+          },
+          {
+            "ja": "期限を食べてください。",
+            "vi": "Xin hãy ăn hạn chót."
+          },
+          {
+            "ja": "期限はもうありません。",
+            "vi": "Không còn hạn nữa."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「〜ていただけないでしょうか」 là cách xin việc gì đó rất khiêm tốn."
+      },
+      {
+        "question_vi": "Khi xin lùi hạn, cần kèm gì để thuyết phục?",
+        "options": [
+          {
+            "ja": "理由と完成予定日をお伝えします。",
+            "vi": "Tôi sẽ nêu lý do và ngày dự kiến hoàn thành."
+          },
+          {
+            "ja": "何も言いません。",
+            "vi": "Tôi không nói gì cả."
+          },
+          {
+            "ja": "明日は休みます。",
+            "vi": "Ngày mai tôi nghỉ."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Có lý do cụ thể và thời điểm dự kiến giúp cấp trên dễ quyết định."
+      },
+      {
+        "question_vi": "Đã biết trước sẽ trễ, nên báo khi nào?",
+        "options": [
+          {
+            "ja": "なるべく早く",
+            "vi": "Càng sớm càng tốt"
+          },
+          {
+            "ja": "締切の当日に",
+            "vi": "Ngay trong ngày hạn"
+          },
+          {
+            "ja": "提出後に",
+            "vi": "Sau khi nộp"
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Báo sớm để cấp trên có thời gian điều chỉnh (nguyên tắc 報連相)."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8002,6 +8751,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "bao-cham-tien-do",
+    "topic_title": "Báo chậm tiến độ & xin lùi hạn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8140,6 +8893,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "meeting",
+    "topic": "hop-nhom",
+    "topic_title": "Họp nhóm & báo tiến độ trong họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8288,6 +9045,7 @@
     ],
     "references": [],
     "tags": [],
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8435,6 +9193,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "dien-thoai-nhan-cuoc",
+    "topic_title": "Nhận cuộc gọi",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8578,6 +9340,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "dien-thoai-nhan-cuoc",
+    "topic_title": "Nhận cuộc gọi",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8716,6 +9482,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "dien-thoai-loi-nhan",
+    "topic_title": "Ghi & nhắc lại lời nhắn",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -8864,6 +9634,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "dien-thoai-loi-nhan",
+    "topic_title": "Ghi & nhắc lại lời nhắn",
+    "minutes": 8,
+    "quiz": [
+      {
+        "question_vi": "Không nghe rõ số điện thoại, nên hỏi lại thế nào?",
+        "options": [
+          {
+            "ja": "もう一度、お電話番号をお願いできますか。",
+            "vi": "Anh/chị vui lòng đọc lại số điện thoại được không ạ?"
+          },
+          {
+            "ja": "聞こえません、以上。",
+            "vi": "Không nghe thấy, hết."
+          },
+          {
+            "ja": "もういいです。",
+            "vi": "Thôi được rồi."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「もう一度」 + 「お願いできますか」 là cách hỏi lại lịch sự."
+      },
+      {
+        "question_vi": "Muốn nhắc lại nội dung để xác nhận, dùng câu nào?",
+        "options": [
+          {
+            "ja": "確認させていただきます。",
+            "vi": "Tôi xin xác nhận lại ạ."
+          },
+          {
+            "ja": "確認しません。",
+            "vi": "Tôi không xác nhận."
+          },
+          {
+            "ja": "確認はいいです。",
+            "vi": "Không cần xác nhận."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「確認させていただきます」 là cách lịch sự để xác nhận lại nội dung."
+      },
+      {
+        "question_vi": "Trong 「田中様」, chữ 「様」 có nghĩa gì?",
+        "options": [
+          {
+            "ja": "田中様",
+            "vi": "Kính ngữ dùng sau tên khách hoặc người nghe."
+          },
+          {
+            "ja": "田中くん",
+            "vi": "Hậu tố thân mật, thường dùng cho người nhỏ tuổi hơn."
+          },
+          {
+            "ja": "田中ちゃん",
+            "vi": "Hậu tố rất thân mật."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「様」 là kính ngữ trang trọng, dùng với khách và người bên ngoài; 「くん」 và 「ちゃん」 thân mật hơn."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9007,6 +9840,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "goi-nham-so",
+    "topic_title": "Gọi nhầm số",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9150,6 +9987,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "goi-nham-so",
+    "topic_title": "Gọi nhầm số",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9293,6 +10134,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-xin-loi-tre",
+    "topic_title": "Email xin lỗi vì trả lời muộn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9431,6 +10276,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-xin-loi-tre",
+    "topic_title": "Email xin lỗi vì trả lời muộn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9574,6 +10423,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-dinh-kem",
+    "topic_title": "Email đính kèm tài liệu",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9712,6 +10565,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-dinh-kem",
+    "topic_title": "Email đính kèm tài liệu",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -9860,6 +10717,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-bao-gia",
+    "topic_title": "Email báo giá",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10003,6 +10864,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "email-bao-gia",
+    "topic_title": "Email báo giá",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10146,6 +11011,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "thu-moi-hop",
+    "topic_title": "Thư mời họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10289,6 +11158,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "comms",
+    "topic": "thu-moi-hop",
+    "topic_title": "Thư mời họp",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10432,6 +11305,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "trao-danh-thiep",
+    "topic_title": "Trao danh thiếp & giới thiệu",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10579,6 +11456,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "trao-danh-thiep",
+    "topic_title": "Trao danh thiếp & giới thiệu",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10722,6 +11603,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "hoi-nhu-cau",
+    "topic_title": "Hỏi nhu cầu & đề xuất hợp tác",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -10865,6 +11750,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "hoi-nhu-cau",
+    "topic_title": "Hỏi nhu cầu & đề xuất hợp tác",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11008,6 +11897,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "bao-gia-gia-ca",
+    "topic_title": "Giải thích báo giá",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11151,6 +12044,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "bao-gia-gia-ca",
+    "topic_title": "Giải thích báo giá",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11294,6 +12191,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "giao-hang",
+    "topic_title": "Thời hạn giao hàng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11442,6 +12343,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "giao-hang",
+    "topic_title": "Thời hạn giao hàng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11585,6 +12490,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "khieu-nai",
+    "topic_title": "Lắng nghe & xử lý khiếu nại",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11733,6 +12642,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "khieu-nai",
+    "topic_title": "Lắng nghe & xử lý khiếu nại",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -11876,6 +12789,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "uu-dai",
+    "topic_title": "Giảm giá & ưu đãi thay thế",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12014,6 +12931,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "uu-dai",
+    "topic_title": "Giảm giá & ưu đãi thay thế",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12152,6 +13073,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "cam-on-khach",
+    "topic_title": "Cảm ơn khách hàng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12300,6 +13225,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "client",
+    "topic": "cam-on-khach",
+    "topic_title": "Cảm ơn khách hàng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12443,6 +13372,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "lam-them-gio",
+    "topic_title": "Làm thêm giờ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12577,6 +13510,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "lam-them-gio",
+    "topic_title": "Làm thêm giờ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12721,6 +13658,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "tiec-cong-ty",
+    "topic_title": "Tiệc công ty",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -12864,6 +13805,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "tiec-cong-ty",
+    "topic_title": "Tiệc công ty",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13011,6 +13956,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "dieu-chuyen",
+    "topic_title": "Điều chuyển phòng ban",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13158,6 +14107,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "dieu-chuyen",
+    "topic_title": "Điều chuyển phòng ban",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13301,6 +14254,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "gop-y-huong-dan",
+    "topic_title": "Nhận góp ý & hướng dẫn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13444,6 +14401,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "horenso",
+    "topic": "gop-y-huong-dan",
+    "topic_title": "Nhận góp ý & hướng dẫn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13587,6 +14548,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "ban-be-cuoi-tuan",
+    "topic_title": "Bạn bè & cuối tuần",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13730,6 +14695,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "noi-chuyen-than-mat",
+    "topic_title": "Nói chuyện thân mật",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -13877,6 +14846,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "kham-suc-khoe",
+    "topic_title": "Khám sức khỏe & phòng khám",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14025,6 +14998,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "basic",
+    "topic": "xin-nghi",
+    "topic_title": "Xin nghỉ phép & nghỉ ốm",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14168,6 +15145,7 @@
     ],
     "references": [],
     "tags": [],
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14305,6 +15283,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "sinh-nhat-tro-choi",
+    "topic_title": "Sinh nhật & trò chơi nhóm",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14443,6 +15425,69 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "review-code",
+    "topic_title": "Review code",
+    "minutes": 8,
+    "quiz": [
+      {
+        "question_vi": "Góp ý code nhẹ nhàng, câu nào phù hợp?",
+        "options": [
+          {
+            "ja": "この部分、少し読みにくいかもしれません。",
+            "vi": "Đoạn này có thể hơi khó đọc."
+          },
+          {
+            "ja": "この部分はひどいです。",
+            "vi": "Đoạn này tệ quá."
+          },
+          {
+            "ja": "直してください。",
+            "vi": "Hãy sửa đi."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「かもしれません」 làm góp ý nhẹ nhàng, không gây áp lực."
+      },
+      {
+        "question_vi": "Muốn đề xuất đổi tên biến, nói thế nào?",
+        "options": [
+          {
+            "ja": "変数名を変えたほうが分かりやすいと思います。",
+            "vi": "Đổi tên biến sẽ dễ hiểu hơn, tôi nghĩ vậy."
+          },
+          {
+            "ja": "変数名は変です。",
+            "vi": "Tên biến kỳ quặc."
+          },
+          {
+            "ja": "変えて。",
+            "vi": "Đổi đi."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「〜ほうが分かりやすいと思います」 là cách đề xuất khiêm tốn."
+      },
+      {
+        "question_vi": "Khi tác giả đã sửa theo góp ý, nên nói?",
+        "options": [
+          {
+            "ja": "修正してくれて、ありがとうございます！",
+            "vi": "Cảm ơn bạn đã sửa!"
+          },
+          {
+            "ja": "まだ直っていません。",
+            "vi": "Vẫn chưa sửa."
+          },
+          {
+            "ja": "次も直して。",
+            "vi": "Lần sau cũng sửa nhé."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "Cảm ơn khi nhận được sửa đổi giúp không khí review tích cực."
+      }
+    ],
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14581,6 +15626,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "review-code",
+    "topic_title": "Review code",
+    "minutes": 7,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14724,6 +15773,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "bao-loi",
+    "topic_title": "Báo lỗi & hỏi thêm thông tin",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -14872,6 +15925,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "bao-loi",
+    "topic_title": "Báo lỗi & hỏi thêm thông tin",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15015,6 +16072,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "sprint",
+    "topic_title": "Sprint & ước lượng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15158,6 +16219,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "sprint",
+    "topic_title": "Sprint & ước lượng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15301,6 +16366,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "stand-up",
+    "topic_title": "Stand-up hằng ngày",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15444,6 +16513,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "stand-up",
+    "topic_title": "Stand-up hằng ngày",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15592,6 +16665,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "deploy",
+    "topic_title": "Deploy & theo dõi sau phát hành",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15730,6 +16807,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "deploy",
+    "topic_title": "Deploy & theo dõi sau phát hành",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -15877,6 +16958,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "su-co-he-thong",
+    "topic_title": "Sự cố hệ thống",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16025,6 +17110,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "su-co-he-thong",
+    "topic_title": "Sự cố hệ thống",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16173,6 +17262,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "dac-ta-thay-doi",
+    "topic_title": "Làm rõ đặc tả",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16316,6 +17409,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "dac-ta-thay-doi",
+    "topic_title": "Làm rõ đặc tả",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16459,6 +17556,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-kyc",
+    "topic_title": "Xác minh danh tính (KYC)",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16607,6 +17708,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-kyc",
+    "topic_title": "Xác minh danh tính (KYC)",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16755,6 +17860,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-tai-khoan",
+    "topic_title": "Mở tài khoản & thẻ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -16898,6 +18007,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-tai-khoan",
+    "topic_title": "Mở tài khoản & thẻ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17041,6 +18154,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-giao-dich",
+    "topic_title": "Chuyển tiền & kiểm tra giao dịch",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17184,6 +18301,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-giao-dich",
+    "topic_title": "Chuyển tiền & kiểm tra giao dịch",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17327,6 +18448,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-bao-mat",
+    "topic_title": "Cảnh báo bảo mật & khóa thẻ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17475,6 +18600,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "it",
+    "topic": "fin-bao-mat",
+    "topic_title": "Cảnh báo bảo mật & khóa thẻ",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17623,6 +18752,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "kham-suc-khoe",
+    "topic_title": "Khám sức khỏe & phòng khám",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17771,6 +18904,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "thuoc-benh-vien",
+    "topic_title": "Thuốc & triệu chứng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -17914,6 +19051,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "thuoc-benh-vien",
+    "topic_title": "Thuốc & triệu chứng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -18062,6 +19203,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "thuoc-benh-vien",
+    "topic_title": "Thuốc & triệu chứng",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -18210,6 +19355,10 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "ngan-hang-hoa-don",
+    "topic_title": "Ngân hàng & hóa đơn",
+    "minutes": 8,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,
@@ -18353,6 +19502,1059 @@
     ],
     "references": [],
     "tags": [],
+    "group": "life",
+    "topic": "ngan-hang-hoa-don",
+    "topic_title": "Ngân hàng & hóa đơn",
+    "minutes": 8,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-self-intro",
+    "category": "workplace",
+    "level_hint": "N5",
+    "title": "Giới thiệu bản thân ngày đầu đi làm",
+    "context": "Buổi sáng ngày đầu tiên ở ナカシマ. Nhân viên mới được trưởng phòng hỏi thăm trước các đồng nghiệp.",
+    "goal": "Giới thiệu tên, phòng ban, quê quán và lời mong được giúp đỡ bằng lịch sự.",
+    "characters": [
+      {
+        "name": "新人",
+        "role": "Nhân viên mới"
+      },
+      {
+        "name": "部長",
+        "role": "Trưởng phòng"
+      }
+    ],
+    "politeness": "polite",
+    "lines": [
+      {
+        "speaker": "新人",
+        "ja": "はじめまして。{今日|きょう}から{営業部|えいぎょうぶ}で{働|はたら}くことになりました。グエン・ミンと{申|もう}します。",
+        "vi": "Xin chào, từ hôm nay tôi sẽ làm việc ở phòng kinh doanh. Tôi tên là Nguyễn Minh."
+      },
+      {
+        "speaker": "部長",
+        "ja": "ようこそ。{出身|しゅっしん}はどちらですか。",
+        "vi": "Chào mừng. Bạn đến từ đâu?"
+      },
+      {
+        "speaker": "新人",
+        "ja": "ベトナムのハノイから{来|き}ました。{日本語|にほんご}はまだ{勉強|べんきょう}{中|ちゅう}ですが、{一生懸命|いっしょうけんめい}{頑張|がんば}ります。",
+        "vi": "Tôi đến từ Hà Nội, Việt Nam. Tiếng Nhật tôi vẫn đang học, nhưng tôi sẽ cố gắng hết sức."
+      },
+      {
+        "speaker": "部長",
+        "ja": "{分|わ}からないことは{遠慮|えんりょ}なく{聞|き}いてください。",
+        "vi": "Điều gì chưa hiểu thì đừng ngại hỏi nhé."
+      },
+      {
+        "speaker": "新人",
+        "ja": "はい、ありがとうございます。よろしくお{願|ねが}いします。",
+        "vi": "Vâng, cảm ơn anh. Mong anh giúp đỡ ạ."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "出身",
+        "reading": "しゅっしん",
+        "meaning_vi": "quê quán, nơi đến"
+      },
+      {
+        "term": "一生懸命",
+        "reading": "いっしょうけんめい",
+        "meaning_vi": "hết sức, cố gắng"
+      },
+      {
+        "term": "遠慮",
+        "reading": "えんりょ",
+        "meaning_vi": "ngại ngùng, khách sáo"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜ことになりました",
+        "note_vi": "Dùng khi thông báo một việc đã được quyết định (ví dụ được phân về phòng nào), không phải việc mình tự chọn."
+      }
+    ],
+    "alternatives": [
+      {
+        "ja": "ベトナムから{来|き}ました。",
+        "vi": "Tôi đến từ Việt Nam.",
+        "nuance_vi": "Ngắn gọn, phù hợp khi nói chuyện với đồng nghiệp đồng trang lứa."
+      }
+    ],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Bạn tên là Lan, đến từ Đà Nẵng. Giới thiệu bằng lịch sự.",
+        "model_ja": "はじめまして。ランと{申|もう}します。ダナンから{来|き}ました。よろしくお{願|ねが}いします。",
+        "hint_vi": "Mở đầu bằng はじめまして, kết bằng よろしくお願いします."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "basic",
+    "topic": "gioi-thieu-ban-than",
+    "topic_title": "Giới thiệu bản thân",
+    "minutes": 6,
+    "quiz": [
+      {
+        "question_vi": "Câu mở đầu giới thiệu bản thân lần đầu gặp mặt?",
+        "options": [
+          {
+            "ja": "はじめまして。○○と申します。",
+            "vi": "Xin chào, tôi tên là ○○."
+          },
+          {
+            "ja": "やあ、俺は○○。",
+            "vi": "Chào, tôi là ○○."
+          },
+          {
+            "ja": "○○だよ。",
+            "vi": "Tôi là ○○ đây."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「はじめまして」 và 「申します」 là cách mở đầu lịch sự với người mới gặp."
+      },
+      {
+        "question_vi": "Câu kết thúc phần giới thiệu là?",
+        "options": [
+          {
+            "ja": "どうぞよろしくお願いします。",
+            "vi": "Mong anh/chị giúp đỡ ạ."
+          },
+          {
+            "ja": "もういいです。",
+            "vi": "Thôi được rồi."
+          },
+          {
+            "ja": "さようなら。",
+            "vi": "Tạm biệt."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「よろしくお願いします」 là lời kết thường gặp khi giới thiệu."
+      },
+      {
+        "question_vi": "Muốn nói 'Tôi đến từ Việt Nam', chọn?",
+        "options": [
+          {
+            "ja": "ベトナムから来ました。",
+            "vi": "Tôi đến từ Việt Nam."
+          },
+          {
+            "ja": "ベトナムに食べました。",
+            "vi": "Tôi đã ăn ở Việt Nam."
+          },
+          {
+            "ja": "ベトナムが好きです。",
+            "vi": "Tôi thích Việt Nam."
+          }
+        ],
+        "answer": 0,
+        "explanation_vi": "「〜から来ました」 diễn đạt nơi đến."
+      }
+    ],
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-self-intro-team",
+    "category": "meeting",
+    "level_hint": "N4",
+    "title": "Giới thiệu thành viên mới trong họp nhóm",
+    "context": "Buổi họp nhóm đầu tuần. Trưởng nhóm giới thiệu một thành viên mới tham gia dự án.",
+    "goal": "Giới thiệu kinh nghiệm trước đây và cam kết học hỏi, không quá khoa trương.",
+    "characters": [
+      {
+        "name": "川口課長",
+        "role": "Trưởng nhóm"
+      },
+      {
+        "name": "グエン",
+        "role": "Thành viên mới"
+      }
+    ],
+    "politeness": "polite",
+    "lines": [
+      {
+        "speaker": "川口課長",
+        "ja": "では、{新|あたら}しいメンバーを{紹介|しょうかい}します。グエンさん、お{願|ねが}いします。",
+        "vi": "Bây giờ tôi xin giới thiệu thành viên mới. Anh Nguyễn, mời anh."
+      },
+      {
+        "speaker": "グエン",
+        "ja": "はじめまして。{今月|こんげつ}から{プロジェクト|プロジェクト}に{参加|さんか}しました。",
+        "vi": "Xin chào. Từ tháng này tôi tham gia dự án."
+      },
+      {
+        "speaker": "グエン",
+        "ja": "{前|まえ}の{職場|しょくば}では{品質管理|ひんしつかんり}を{担当|たんとう}していました。",
+        "vi": "Ở nơi làm việc trước, tôi phụ trách quản lý chất lượng."
+      },
+      {
+        "speaker": "グエン",
+        "ja": "{皆|みな}さんに{教|おし}えていただきながら、{頑張|がんば}ります。",
+        "vi": "Vừa học hỏi mọi người, tôi sẽ cố gắng."
+      },
+      {
+        "speaker": "川口課長",
+        "ja": "よろしくお{願|ねが}いします。",
+        "vi": "Mong mọi người giúp đỡ."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "紹介",
+        "reading": "しょうかい",
+        "meaning_vi": "giới thiệu"
+      },
+      {
+        "term": "品質管理",
+        "reading": "ひんしつかんり",
+        "meaning_vi": "quản lý chất lượng"
+      },
+      {
+        "term": "担当",
+        "reading": "たんとう",
+        "meaning_vi": "phụ trách"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜ていただきながら",
+        "note_vi": "Vừa làm việc gì vừa nhận sự giúp đỡ của người khác; thể hiện sự khiêm tốn."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Bạn là người mới, nói rằng bạn từng làm kế toán.",
+        "model_ja": "{前|まえ}の{職場|しょくば}では{経理|けいり}を{担当|たんとう}していました。",
+        "hint_vi": "Dùng 〜ていました để nói về kinh nghiệm trước đây."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "basic",
+    "topic": "gioi-thieu-ban-than",
+    "topic_title": "Giới thiệu bản thân",
+    "minutes": 6,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-result-report-done",
+    "category": "report-contact",
+    "level_hint": "N4",
+    "title": "Báo đã hoàn thành công việc được giao",
+    "context": "Cuối giờ chiều. Nhân viên báo trưởng nhóm đã làm xong tài liệu được giao tuần trước và nêu một điểm còn lo.",
+    "goal": "Báo kết quả kèm điểm cần lưu ý, để cấp trên quyết định kịp thời.",
+    "characters": [
+      {
+        "name": "新人",
+        "role": "Nhân viên"
+      },
+      {
+        "name": "課長",
+        "role": "Trưởng nhóm"
+      }
+    ],
+    "politeness": "polite",
+    "lines": [
+      {
+        "speaker": "新人",
+        "ja": "{課長|かちょう}、{先週|せんしゅう}{頼|たの}まれた{資料|しりょう}の{作成|さくせい}が{終|お}わりました。",
+        "vi": "Trưởng nhóm, tài liệu anh nhờ tuần trước tôi đã làm xong rồi ạ."
+      },
+      {
+        "speaker": "課長",
+        "ja": "ありがとう。{確認|かくにん}するよ。{内容|ないよう}はどうだった？",
+        "vi": "Cảm ơn. Để tôi xem. Nội dung thế nào?"
+      },
+      {
+        "speaker": "新人",
+        "ja": "{数字|すうじ}は{全部|ぜんぶ}チェックしました。{不安|ふあん}な{点|てん}は{一|ひと}つだけです。",
+        "vi": "Tôi đã kiểm tra lại toàn bộ số liệu. Chỉ có một điểm tôi còn lo."
+      },
+      {
+        "speaker": "課長",
+        "ja": "そうか。どの{部分|ぶぶん}かな？",
+        "vi": "Vậy à. Là phần nào?"
+      },
+      {
+        "speaker": "新人",
+        "ja": "{表|ひょう}の{最後|さいご}の{列|れつ}です。{前年|ぜんねん}の{数字|すうじ}と{合|あ}わないかもしれません。",
+        "vi": "Là cột cuối của bảng. Có thể không khớp với số liệu năm trước."
+      },
+      {
+        "speaker": "課長",
+        "ja": "{分|わ}かった。{今日|きょう}の{午後|ごご}、{一緒|いっしょ}に{見|み}よう。",
+        "vi": "Hiểu rồi. Chiều nay mình cùng xem nhé."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "資料",
+        "reading": "しりょう",
+        "meaning_vi": "tài liệu"
+      },
+      {
+        "term": "不安",
+        "reading": "ふあん",
+        "meaning_vi": "lo lắng, chưa chắc"
+      },
+      {
+        "term": "前年",
+        "reading": "ぜんねん",
+        "meaning_vi": "năm trước"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜かもしれません",
+        "note_vi": "Diễn đạt khả năng chưa chắc một cách khiêm tốn khi báo cáo rủi ro."
+      }
+    ],
+    "alternatives": [
+      {
+        "ja": "{資料|しりょう}の{作成|さくせい}、{終|お}わりました。",
+        "vi": "Tài liệu làm xong rồi ạ.",
+        "nuance_vi": "Ngắn hơn, dùng khi báo nhanh trong nhóm thân quen."
+      }
+    ],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Báo với trưởng nhóm rằng bạn đã gửi báo cáo, nhưng còn một chỗ chưa chắc.",
+        "model_ja": "{報告書|ほうこくしょ}を{送|おく}りました。ただ、{一|ひと}つ{確認|かくにん}したい{点|てん}があります。",
+        "hint_vi": "Báo kết quả trước, sau đó nêu điểm cần xác nhận."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "horenso",
+    "topic": "bao-ket-qua",
+    "topic_title": "Báo kết quả công việc",
+    "minutes": 7,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-result-report-numbers",
+    "category": "report-contact",
+    "level_hint": "N4",
+    "title": "Báo số liệu doanh số và xin bàn kế hoạch",
+    "context": "Đầu tuần, nhân viên kinh doanh báo trưởng phòng kết quả tháng trước. Doanh số thấp hơn mục tiêu.",
+    "goal": "Báo số liệu rõ ràng, nêu nguyên nhân và xin thời gian bàn kế hoạch tiếp theo.",
+    "characters": [
+      {
+        "name": "社員",
+        "role": "Nhân viên kinh doanh"
+      },
+      {
+        "name": "部長",
+        "role": "Trưởng phòng"
+      }
+    ],
+    "politeness": "polite",
+    "lines": [
+      {
+        "speaker": "社員",
+        "ja": "{部長|ぶちょう}、{今月|こんげつ}の{売上|うりあげ}について{報告|ほうこく}させていただきます。",
+        "vi": "Trưởng phòng, tôi xin báo cáo về doanh thu tháng này."
+      },
+      {
+        "speaker": "部長",
+        "ja": "うん、{聞|き}かせて。",
+        "vi": "Ừ, nói đi."
+      },
+      {
+        "speaker": "社員",
+        "ja": "{目標|もくひょう}の{八割|はちわり}、つまり{八十|はちじゅう}%です。",
+        "vi": "Đạt khoảng 80% mục tiêu, tức tám phần mười."
+      },
+      {
+        "speaker": "部長",
+        "ja": "{少|すこ}し{低|ひく}いね。{原因|げんいん}は{分|わ}かる？",
+        "vi": "Hơi thấp nhỉ. Biết nguyên nhân không?"
+      },
+      {
+        "speaker": "社員",
+        "ja": "{大口|おおぐち}の{取引先|とりひきさき}が{一件|いっけん}{延期|えんき}になったためです。",
+        "vi": "Vì một khách hàng lớn hoãn một hợp đồng."
+      },
+      {
+        "speaker": "社員",
+        "ja": "{来月|らいげつ}の{計画|けいかく}を{見直|みなお}したいのですが、{相談|そうだん}させていただけますか。",
+        "vi": "Tôi muốn xem lại kế hoạch tháng sau, có thể bàn với anh không ạ?"
+      },
+      {
+        "speaker": "部長",
+        "ja": "いいよ。{明日|あした}の{朝|あさ}、{時間|じかん}を{作|つく}ろう。",
+        "vi": "Được. Sáng mai mình dành thời gian nhé."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "売上",
+        "reading": "うりあげ",
+        "meaning_vi": "doanh thu"
+      },
+      {
+        "term": "目標",
+        "reading": "もくひょう",
+        "meaning_vi": "mục tiêu"
+      },
+      {
+        "term": "大口",
+        "reading": "おおぐち",
+        "meaning_vi": "khách lớn, đơn lớn"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜させていただけますか",
+        "note_vi": "Xin phép một cách khiêm tốn trước khi làm việc gì đó, như xin được bàn bạc."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Báo doanh số đạt 90% mục tiêu.",
+        "model_ja": "{目標|もくひょう}の{九割|きゅうわり}を{達成|たっせい}しました。",
+        "hint_vi": "九割 là 90%."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "horenso",
+    "topic": "bao-ket-qua",
+    "topic_title": "Báo kết quả công việc",
+    "minutes": 8,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-meeting-ask-opinion",
+    "category": "meeting",
+    "level_hint": "N3",
+    "title": "Hỏi ý kiến từng người trong cuộc họp",
+    "context": "Cuộc họp nhóm về việc đổi lịch ra mắt sản phẩm. Người điều phối lần lượt hỏi ý kiến từng thành viên.",
+    "goal": "Điều phối họp để mọi người đều phát biểu, và tóm tắt ý kiến một cách trung lập.",
+    "characters": [
+      {
+        "name": "司会",
+        "role": "Người điều phối"
+      },
+      {
+        "name": "田中",
+        "role": "Thành viên"
+      },
+      {
+        "name": "佐藤",
+        "role": "Thành viên"
+      }
+    ],
+    "politeness": "polite",
+    "lines": [
+      {
+        "speaker": "司会",
+        "ja": "では、{次|つぎ}の{議題|ぎだい}に{進|すす}みます。{田中|たなか}さん、いかがでしょうか。",
+        "vi": "Vậy chúng ta chuyển sang chủ đề tiếp theo. Anh Tanaka, anh thấy thế nào ạ?"
+      },
+      {
+        "speaker": "田中",
+        "ja": "{私|わたし}は{賛成|さんせい}です。ただ、{日程|にってい}を{少|すこ}し{延|の}ばしたほうがいいと{思|おも}います。",
+        "vi": "Tôi đồng ý. Tuy nhiên tôi nghĩ nên lùi lịch một chút."
+      },
+      {
+        "speaker": "司会",
+        "ja": "なるほど。{佐藤|さとう}さんはいかがですか。",
+        "vi": "Ra vậy. Anh Sato thì sao ạ?"
+      },
+      {
+        "speaker": "佐藤",
+        "ja": "{予算|よさん}の{面|めん}で、{今|いま}は{難|むずか}しいと{思|おも}います。",
+        "vi": "Về mặt ngân sách, tôi nghĩ bây giờ hơi khó."
+      },
+      {
+        "speaker": "司会",
+        "ja": "{分|わ}かりました。ご{意見|いけん}ありがとうございます。",
+        "vi": "Tôi hiểu rồi. Cảm ơn ý kiến của anh."
+      },
+      {
+        "speaker": "司会",
+        "ja": "では、{日程|にってい}は{来週|らいしゅう}という{方向|ほうこう}で{検討|けんとう}します。",
+        "vi": "Vậy chúng ta xem xét phương án dời sang tuần sau."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "議題",
+        "reading": "ぎだい",
+        "meaning_vi": "chủ đề họp"
+      },
+      {
+        "term": "賛成",
+        "reading": "さんせい",
+        "meaning_vi": "đồng ý, tán thành"
+      },
+      {
+        "term": "検討",
+        "reading": "けんとう",
+        "meaning_vi": "xem xét"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜ほうがいいと思います",
+        "note_vi": "Đưa ra đề xuất một cách nhẹ nhàng thay vì khẳng định."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Hỏi một người chưa phát biểu ý kiến trong họp.",
+        "model_ja": "{鈴木|すずき}さんはいかがでしょうか。",
+        "hint_vi": "いかがでしょうか là cách mời ý kiến lịch sự."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "meeting",
+    "topic": "hoi-y-kien-hop",
+    "topic_title": "Hỏi ý kiến & kết thúc họp",
+    "minutes": 7,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-meeting-closing",
+    "category": "meeting",
+    "level_hint": "N4",
+    "title": "Kết thúc họp và chốt việc cần làm",
+    "context": "Cuối buổi họp, người điều phối tóm tắt các việc tiếp theo, ai làm gì và đến khi nào.",
+    "goal": "Chốt rõ người phụ trách và hạn hoàn thành, rồi cảm ơn mọi người.",
+    "characters": [
+      {
+        "name": "司会",
+        "role": "Người điều phối"
+      },
+      {
+        "name": "鈴木",
+        "role": "Thành viên"
+      }
+    ],
+    "politeness": "polite",
+    "lines": [
+      {
+        "speaker": "司会",
+        "ja": "{本日|ほんじつ}の{会議|かいぎ}はここまでにします。",
+        "vi": "Cuộc họp hôm nay xin dừng tại đây."
+      },
+      {
+        "speaker": "司会",
+        "ja": "{最後|さいご}に{次|つぎ}のアクションを{確認|かくにん}します。",
+        "vi": "Cuối cùng, tôi xác nhận lại việc cần làm tiếp theo."
+      },
+      {
+        "speaker": "司会",
+        "ja": "{資料|しりょう}の{修正|しゅうせい}は{鈴木|すずき}さん、{金曜日|きんようび}までにお{願|ねが}いします。",
+        "vi": "Việc chỉnh sửa tài liệu nhờ anh Suzuki hoàn thành trước thứ Sáu."
+      },
+      {
+        "speaker": "鈴木",
+        "ja": "はい、{承知|しょうち}しました。",
+        "vi": "Vâng, tôi đã rõ."
+      },
+      {
+        "speaker": "司会",
+        "ja": "{議事録|ぎじろく}は{私|わたし}が{今日|きょう}{中|ちゅう}に{共有|きょうゆう}します。",
+        "vi": "Biên bản họp, tôi sẽ chia sẻ trong hôm nay."
+      },
+      {
+        "speaker": "司会",
+        "ja": "{皆|みな}さん、お{疲|つか}れさまでした。",
+        "vi": "Cảm ơn mọi người đã vất vả."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "議事録",
+        "reading": "ぎじろく",
+        "meaning_vi": "biên bản họp"
+      },
+      {
+        "term": "承知",
+        "reading": "しょうち",
+        "meaning_vi": "đã hiểu, đã rõ"
+      },
+      {
+        "term": "共有",
+        "reading": "きょうゆう",
+        "meaning_vi": "chia sẻ"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜までに",
+        "note_vi": "Hạn chót: làm xong trước thời điểm đó (khác 〜まで là đến lúc đó)."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Nhận việc và xác nhận bạn đã hiểu.",
+        "model_ja": "はい、{承知|しょうち}しました。{水曜日|すいようび}までに{対応|たいおう}します。",
+        "hint_vi": "Nhắc lại hạn để tránh hiểu nhầm."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "meeting",
+    "topic": "hoi-y-kien-hop",
+    "topic_title": "Hỏi ý kiến & kết thúc họp",
+    "minutes": 7,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-client-product-demo",
+    "category": "keigo",
+    "level_hint": "N3",
+    "title": "Giới thiệu sản phẩm cho khách hàng",
+    "context": "Buổi gặp khách ở phòng họp. Nhân viên kinh doanh giới thiệu tính năng mới phù hợp với công việc của khách.",
+    "goal": "Trình bày sản phẩm bằng kính ngữ, đưa ví dụ cụ thể và mời khách đặt câu hỏi.",
+    "characters": [
+      {
+        "name": "営業",
+        "role": "Nhân viên kinh doanh"
+      },
+      {
+        "name": "顧客",
+        "role": "Khách hàng"
+      }
+    ],
+    "politeness": "keigo",
+    "lines": [
+      {
+        "speaker": "営業",
+        "ja": "{本日|ほんじつ}はお{時間|じかん}をいただき、ありがとうございます。",
+        "vi": "Hôm nay cảm ơn anh đã dành thời gian cho chúng tôi."
+      },
+      {
+        "speaker": "顧客",
+        "ja": "いえいえ。{新|あたら}しい{製品|せいひん}を{楽|たの}しみにしていました。",
+        "vi": "Không có gì. Tôi rất mong chờ sản phẩm mới."
+      },
+      {
+        "speaker": "営業",
+        "ja": "ありがとうございます。まず、{概要|がいよう}をご{説明|せつめい}いたします。",
+        "vi": "Cảm ơn anh. Trước hết, tôi xin giới thiệu tổng quan."
+      },
+      {
+        "speaker": "顧客",
+        "ja": "はい、お{願|ねが}いします。",
+        "vi": "Vâng, xin anh."
+      },
+      {
+        "speaker": "営業",
+        "ja": "{御社|おんしゃ}の{業務|ぎょうむ}に{合|あ}うように、{機能|きのう}を{絞|しぼ}っております。",
+        "vi": "Chúng tôi đã chọn lọc các tính năng để phù hợp với nghiệp vụ của quý công ty."
+      },
+      {
+        "speaker": "顧客",
+        "ja": "{具体的|ぐたいてき}にどの{部分|ぶぶん}ですか。",
+        "vi": "Cụ thể là phần nào ạ?"
+      },
+      {
+        "speaker": "営業",
+        "ja": "{請求書|せいきゅうしょ}の{作成|さくせい}が{自動|じどう}になる{点|てん}です。",
+        "vi": "Là việc tự động lập hóa đơn ạ."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "概要",
+        "reading": "がいよう",
+        "meaning_vi": "tổng quan"
+      },
+      {
+        "term": "業務",
+        "reading": "ぎょうむ",
+        "meaning_vi": "nghiệp vụ, công việc"
+      },
+      {
+        "term": "請求書",
+        "reading": "せいきゅうしょ",
+        "meaning_vi": "hóa đơn, phiếu yêu cầu thanh toán"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜ております",
+        "note_vi": "Khiêm nhường hóa hành động của mình khi nói với khách."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Hỏi khách có muốn xem phần bảo mật không.",
+        "model_ja": "セキュリティの{部分|ぶぶん}もご{覧|らん}になりますか。",
+        "hint_vi": "ご覧になりますか là cách hỏi kính ngữ."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "client",
+    "topic": "gioi-thieu-san-pham",
+    "topic_title": "Giới thiệu sản phẩm & theo dõi báo giá",
+    "minutes": 8,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-client-follow-up-quote",
+    "category": "keigo",
+    "level_hint": "N3",
+    "title": "Theo dõi báo giá sau khi gửi cho khách",
+    "context": "Vài ngày sau khi gửi báo giá, nhân viên kinh doanh gọi hỏi khách và ghi nhận điểm khách còn băn khoăn.",
+    "goal": "Hỏi ý kiến khách một cách khiêm tốn, ghi nhận phản hồi và hẹn thời điểm gửi bản sửa.",
+    "characters": [
+      {
+        "name": "営業",
+        "role": "Nhân viên kinh doanh"
+      },
+      {
+        "name": "顧客",
+        "role": "Khách hàng"
+      }
+    ],
+    "politeness": "keigo",
+    "lines": [
+      {
+        "speaker": "営業",
+        "ja": "{先日|せんじつ}お{送|おく}りした{見積書|みつもりしょ}をご{覧|らん}いただけましたでしょうか。",
+        "vi": "Anh đã xem được báo giá chúng tôi gửi hôm trước chưa ạ?"
+      },
+      {
+        "speaker": "顧客",
+        "ja": "はい、{拝見|はいけん}しました。{少|すこ}し{高|たか}いと{感|かん}じています。",
+        "vi": "Vâng, tôi đã xem. Tôi thấy hơi cao."
+      },
+      {
+        "speaker": "営業",
+        "ja": "ご{意見|いけん}をありがとうございます。どの{項目|こうもく}がご{負担|ふたん}になりそうでしょうか。",
+        "vi": "Cảm ơn ý kiến của anh. Hạng mục nào đang gây gánh nặng cho anh ạ?"
+      },
+      {
+        "speaker": "顧客",
+        "ja": "{保守|ほしゅ}の{費用|ひよう}です。",
+        "vi": "Chi phí bảo trì ạ."
+      },
+      {
+        "speaker": "営業",
+        "ja": "かしこまりました。{保守|ほしゅ}の{内容|ないよう}を{見直|みなお}して、{明日|あした}{中|ちゅう}に{改定版|かいていばん}をお{送|おく}りします。",
+        "vi": "Vâng, tôi sẽ xem lại nội dung bảo trì và gửi bản sửa đổi trong ngày mai."
+      },
+      {
+        "speaker": "顧客",
+        "ja": "お{願|ねが}いします。",
+        "vi": "Vâng, nhờ anh."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "見積書",
+        "reading": "みつもりしょ",
+        "meaning_vi": "báo giá"
+      },
+      {
+        "term": "拝見",
+        "reading": "はいけん",
+        "meaning_vi": "xem (khiêm nhường)"
+      },
+      {
+        "term": "改定版",
+        "reading": "かいていばん",
+        "meaning_vi": "bản sửa đổi"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜でしょうか",
+        "note_vi": "Hỏi một cách mềm mại và lịch sự, nhất là khi hỏi về ý kiến khách."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [
+      {
+        "prompt_vi": "Hỏi khách đã nhận được tài liệu chưa.",
+        "model_ja": "{資料|しりょう}はお{手元|てもと}に{届|とど}いておりますでしょうか。",
+        "hint_vi": "お手元に届いておりますでしょうか là cách hỏi khéo."
+      }
+    ],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "client",
+    "topic": "gioi-thieu-san-pham",
+    "topic_title": "Giới thiệu sản phẩm & theo dõi báo giá",
+    "minutes": 7,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-life-company-trip",
+    "category": "workplace",
+    "level_hint": "N4",
+    "title": "Bàn chuyện đi du lịch cùng công ty",
+    "context": "Giờ nghỉ trưa, hai đồng nghiệp bàn nơi đi chuyến du lịch công ty tháng sau.",
+    "goal": "Trao đổi ý kiến thân mật, hỏi người phụ trách và đưa ra đề xuất.",
+    "characters": [
+      {
+        "name": "同僚A",
+        "role": "Đồng nghiệp"
+      },
+      {
+        "name": "同僚B",
+        "role": "Đồng nghiệp"
+      }
+    ],
+    "politeness": "mixed",
+    "lines": [
+      {
+        "speaker": "同僚A",
+        "ja": "{来月|らいげつ}の{社員旅行|しゃいんりょこう}、どこに{行|い}く？",
+        "vi": "Chuyến du lịch công ty tháng sau, đi đâu nhỉ?"
+      },
+      {
+        "speaker": "同僚B",
+        "ja": "{温泉|おんせん}とかいいんじゃない？",
+        "vi": "Suối nước nóng chẳng hạn, được chứ?"
+      },
+      {
+        "speaker": "同僚A",
+        "ja": "いいね。ただ、{予算|よさん}が{決|き}まってないよ。",
+        "vi": "Hay đó. Nhưng ngân sách chưa được quyết."
+      },
+      {
+        "speaker": "同僚B",
+        "ja": "{幹事|かんじ}に{聞|き}いてみる？",
+        "vi": "Hỏi người phụ trách tổ chức thử không?"
+      },
+      {
+        "speaker": "同僚A",
+        "ja": "うん、{聞|き}いてみよう。{日帰|ひがえ}りのほうがいいかな。",
+        "vi": "Ừ, hỏi thử đi. Đi trong ngày có lẽ tốt hơn nhỉ?"
+      },
+      {
+        "speaker": "同僚B",
+        "ja": "{泊|と}まりのほうが{楽|たの}しいと{思|おも}うけど。",
+        "vi": "Nhưng mình nghĩ ở lại qua đêm sẽ vui hơn."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "社員旅行",
+        "reading": "しゃいんりょこう",
+        "meaning_vi": "du lịch công ty"
+      },
+      {
+        "term": "幹事",
+        "reading": "かんじ",
+        "meaning_vi": "người phụ trách tổ chức (sự kiện)"
+      },
+      {
+        "term": "日帰り",
+        "reading": "ひがえり",
+        "meaning_vi": "đi trong ngày"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜んじゃない？",
+        "note_vi": "Gợi ý nhẹ nhàng trong văn nói thân mật."
+      }
+    ],
+    "alternatives": [],
+    "other_situations": [],
+    "drills": [],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "life",
+    "topic": "nghi-giai-lao",
+    "topic_title": "Nghỉ giải lao & đi chơi cùng công ty",
+    "minutes": 7,
+    "origin": "ai_generated",
+    "status": "ai_generated",
+    "hidden": false,
+    "source_id": "src-ai-seed",
+    "source_note": "AI (Claude) soạn ngày 2026-10-22 cho dữ liệu mẫu; chưa có giáo viên/người bản ngữ rà soát.",
+    "reviewed_by": null,
+    "last_verified": null,
+    "created_at": "2026-10-22T00:00:00.000Z",
+    "updated_at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "c-life-coffee-break",
+    "category": "casual",
+    "level_hint": "N5",
+    "title": "Rủ nhau uống cà phê giờ nghỉ",
+    "context": "Chiều thứ Năm, đàn chị rủ đàn em đi uống cà phê cho đỡ mệt sau nhiều ngày bận rộn.",
+    "goal": "Rủ nhau nghỉ ngơi bằng giọng thân mật và hỏi thăm nhau.",
+    "characters": [
+      {
+        "name": "先輩",
+        "role": "Đàn chị"
+      },
+      {
+        "name": "後輩",
+        "role": "Đàn em"
+      }
+    ],
+    "politeness": "casual",
+    "lines": [
+      {
+        "speaker": "先輩",
+        "ja": "{一緒|いっしょ}にコーヒーでもどう？",
+        "vi": "Đi uống cà phê cùng không?"
+      },
+      {
+        "speaker": "後輩",
+        "ja": "いいですね。{少|すこ}し{休|やす}みたかったんです。",
+        "vi": "Hay quá. Em cũng đang muốn nghỉ một chút."
+      },
+      {
+        "speaker": "先輩",
+        "ja": "{最近|さいきん}、{忙|いそが}しかったもんね。",
+        "vi": "Dạo này bận quá nhỉ."
+      },
+      {
+        "speaker": "後輩",
+        "ja": "はい、{毎日|まいにち}{残業|ざんぎょう}しています。",
+        "vi": "Vâng, ngày nào em cũng làm thêm giờ."
+      },
+      {
+        "speaker": "先輩",
+        "ja": "{無理|むり}しないでね。{今度|こんど}は{私|わたし}が{誘|さそ}うから、{週末|しゅうまつ}の{話|はなし}もしよう。",
+        "vi": "Đừng cố quá nhé. Lần sau chị rủ, rồi mình nói chuyện cuối tuần."
+      }
+    ],
+    "vocab_notes": [
+      {
+        "term": "残業",
+        "reading": "ざんぎょう",
+        "meaning_vi": "làm thêm giờ"
+      },
+      {
+        "term": "無理",
+        "reading": "むり",
+        "meaning_vi": "quá sức, không ổn"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "pattern": "〜もんね",
+        "note_vi": "Đồng tình với điều người kia vừa nói, dùng trong văn nói thân mật."
+      }
+    ],
+    "alternatives": [
+      {
+        "ja": "{一緒|いっしょ}に{行|い}かない？",
+        "vi": "Đi cùng không?",
+        "nuance_vi": "Rủ đơn giản, dùng với bạn bè."
+      }
+    ],
+    "other_situations": [],
+    "drills": [],
+    "roleplay": [],
+    "references": [],
+    "tags": [],
+    "group": "life",
+    "topic": "nghi-giai-lao",
+    "topic_title": "Nghỉ giải lao & đi chơi cùng công ty",
+    "minutes": 6,
     "origin": "ai_generated",
     "status": "ai_generated",
     "hidden": false,

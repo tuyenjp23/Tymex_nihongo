@@ -1,6 +1,7 @@
 import { z } from "zod";
 import {
   CONVERSATION_CATEGORIES,
+  CONVERSATION_GROUPS,
   LESSON_MODULES,
   LEVELS,
   ORIGINS,
@@ -481,6 +482,27 @@ export const ConversationSchema = z
         }),
       )
       .max(12),
+    /** Nhóm và chủ đề (gom 2–3 hội thoại cùng tình huống). Không có = hội thoại đứng riêng. */
+    group: z.enum(CONVERSATION_GROUPS).optional(),
+    topic: z.string().min(1).max(60).optional(),
+    topic_title: z.string().min(1).max(120).optional(),
+    /** Thời lượng ước lượng (phút) để người học chọn bài 5–10 phút. */
+    minutes: z.number().int().min(1).max(30).optional(),
+    /** Quiz kiểm tra hiểu bài: 3–5 câu, mỗi câu 2–4 đáp án. */
+    quiz: z
+      .array(
+        z
+          .object({
+            question_vi: vi,
+            options: z.array(z.object({ ja, vi })).min(2).max(4),
+            answer: z.number().int().min(0),
+            explanation_vi: vi,
+          })
+          .refine((q) => q.answer < q.options.length, { message: "Đáp án đúng nằm ngoài danh sách lựa chọn" }),
+      )
+      .min(3)
+      .max(5)
+      .optional(),
     references: z.array(z.object({ title: z.string().min(1), url: z.string().max(600) })).max(10),
     tags: z.array(z.string().max(40)).max(20),
     ...provenanceShape,
