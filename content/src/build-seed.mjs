@@ -11,6 +11,11 @@ import { grammar as baseGrammar } from "./grammar.mjs";
 import { passages, questions as baseQuestions } from "./questions.mjs";
 import { extraVocab, extraKanji, extraGrammar, extraQuestions } from "./extra.mjs";
 import { quizSets } from "./quiz-sets.mjs";
+import * as jlptN5 from "./jlpt-n5.mjs";
+import * as jlptN4 from "./jlpt-n4.mjs";
+import * as jlptN3 from "./jlpt-n3.mjs";
+import * as jlptN2 from "./jlpt-n2.mjs";
+import * as jlptN1 from "./jlpt-n1.mjs";
 import { conversations as conversationsCore } from "./conversations.mjs";
 import { conversationsBatch1 } from "./conversations-batch1.mjs";
 import { conversationsBatch2 } from "./conversations-batch2.mjs";
@@ -63,10 +68,18 @@ const prov = () => ({
 const vocab = [...baseVocab, ...extraVocab];
 const kanji = [...baseKanji, ...extraKanji];
 const grammar = [...baseGrammar, ...extraGrammar];
-const questions = [...baseQuestions, ...extraQuestions];
+// Giai đoạn 4: câu hỏi/bài đọc-nghe JLPT bổ sung, nối SAU cùng để ID cũ không đổi.
+const jlptPacks = [jlptN5, jlptN4, jlptN3, jlptN2, jlptN1];
+const questions = [...baseQuestions, ...extraQuestions, ...jlptPacks.flatMap((p) => p.questions)];
+const allPassages = [...passages, ...jlptPacks.flatMap((p) => p.passages)];
 const T2 = "2026-10-23T00:00:00.000Z";
 const EXTRA_NOTE = "AI (Claude) soạn ngày 2026-10-23 để mở rộng dữ liệu mẫu cấp N4–N1; chưa có giáo viên/người bản ngữ rà soát. Không phải đề/giáo trình chính thức.";
 /** Bản ghi từ vị trí `from` trở đi là nội dung mở rộng: đóng dấu ngày/ghi chú nguồn đúng với lúc soạn. */
+const JLPT_STAMP = {
+  source_note: "AI (Claude) soạn ngày 2026-12-25 (bổ sung luyện thi); chưa có giáo viên/người bản ngữ rà soát.",
+  created_at: "2026-12-25T00:00:00.000Z",
+  updated_at: "2026-12-25T00:00:00.000Z",
+};
 const stampExtra = (records, from) => records.map((r, i) => (i >= from ? { ...r, source_note: EXTRA_NOTE, created_at: T2, updated_at: T2 } : r));
 
 const fail = (msg) => {
@@ -172,8 +185,8 @@ const grammarRecords0 = grammar.map((g) => ({
 const grammarRecords = stampExtra(grammarRecords0, baseGrammar.length);
 
 // ───────── Bài đọc/nghe ─────────
-dup(passages.map((p) => p.key), "key bài đọc/nghe");
-const passageRecords = passages.map((p) => ({
+dup(allPassages.map((p) => p.key), "key bài đọc/nghe");
+const passageRecords = allPassages.map((p) => ({
   id: `p-${p.key}`,
   level: p.level,
   kind: p.kind,
@@ -183,7 +196,7 @@ const passageRecords = passages.map((p) => ({
   script: p.script,
   tags: [],
   ...prov(),
-}));
+})).map((r, i) => (i >= passages.length ? { ...r, ...JLPT_STAMP } : r));
 const passageIds = new Set(passageRecords.map((p) => p.id));
 
 // ───────── Câu hỏi ─────────
@@ -255,7 +268,9 @@ const questionRecords0 = questions.map(([level, skill, topic, stem, options, cor
   };
 });
 
-const questionRecords = stampExtra(questionRecords0, baseQuestions.length);
+// Câu giai đoạn 4 ghi đúng ngày soạn của nó.
+const jlptFrom = baseQuestions.length + extraQuestions.length;
+const questionRecords = stampExtra(questionRecords0, baseQuestions.length).map((r, i) => (i >= jlptFrom ? { ...r, ...JLPT_STAMP } : r));
 
 // ───────── Bộ đề ─────────
 dup(quizSets.map((s) => s.key), "key bộ đề");

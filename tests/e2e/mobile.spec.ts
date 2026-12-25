@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("điện thoại: thanh dưới hiển thị, không tràn ngang, menu mở được", async ({ page }) => {
-  for (const path of ["/", "/vocabulary", "/jlpt/N5", "/games", "/progress", "/conversation", "/conversation/c-self-intro", "/speaking", "/speaking?c=c-self-intro"]) {
+  for (const path of ["/", "/vocabulary", "/jlpt", "/jlpt/N5", "/games", "/progress", "/conversation", "/conversation/c-self-intro", "/speaking", "/speaking?c=c-self-intro"]) {
     await page.goto(path);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     expect(overflow, `tràn ngang ở ${path}`).toBeLessThanOrEqual(1);

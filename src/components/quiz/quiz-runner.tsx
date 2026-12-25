@@ -78,6 +78,8 @@ function Inner({ pool, passages, kind, level, skill, wrongMode, backHref, fixedS
   const [session, setSession] = React.useState<Session | null>(null);
   const [answers, setAnswers] = React.useState<Record<string, Answer>>({});
   const [index, setIndex] = React.useState(0);
+  const [marked, setMarked] = React.useState<Record<string, boolean>>({});
+  const [submitOpen, setSubmitOpen] = React.useState(false);
   const [now, setNow] = React.useState(() => Date.now());
   const questionShownAt = React.useRef(0);
   const finishedRef = React.useRef(false);
@@ -103,6 +105,8 @@ function Inner({ pool, passages, kind, level, skill, wrongMode, backHref, fixedS
       endAt: kind === "mock" ? startedAt + mockTimeLimitSeconds(picked.length) * 1000 : null,
     });
     setAnswers({});
+    setMarked({});
+    setSubmitOpen(false);
     setIndex(0);
     finishedRef.current = false;
     questionShownAt.current = Date.now();
@@ -168,34 +172,42 @@ function Inner({ pool, passages, kind, level, skill, wrongMode, backHref, fixedS
   }, [phase, timeLimit, now, answers, finish]);
 
   function choose(optionId: string) {
-    if (!current || answers[current.id]) return; // khóa: mỗi câu chỉ ghi nhận một lần
+    // Luyện tập có phản hồi ngay nên khóa sau lần chọn đầu; kiểm tra/thi thử được đổi đáp án trước khi nộp.
+    if (!current || (kind === "practice" && answers[current.id])) return;
     const a: Answer = { chosen: optionId, correct: isCorrect(current, optionId), ms: Date.now() - questionShownAt.current };
     setAnswers((prev) => ({ ...prev, [current.id]: a }));
   }
 
+  function go(i: number) {
+    setIndex(i);
+    questionShownAt.current = Date.now();
+  }
+
+  const unanswered = session?.questions.filter((q) => !answers[q.id]).length ?? 0;
+  const markedCount = Object.values(marked).filter(Boolean).length;
+
   function next() {
     if (!current) return;
-    const answeredNow = answers[current.id];
-    // Với bài kiểm tra/thi thử cho phép bỏ trống câu (tính là chưa trả lời)
-    const finalAnswers = answeredNow ? answers : { ...answers };
-    if (index + 1 >= total) {
-      finish(finalAnswers);
-    } else {
-      setIndex((i) => i + 1);
-      questionShownAt.current = Date.now();
-    }
+    if (index + 1 < total) return go(index + 1);
+    // Còn câu bỏ trống hoặc đang đánh dấu thì hỏi lại trước khi nộp.
+    if (kind !== "practice" && (unanswered > 0 || markedCount > 0)) return setSubmitOpen(true);
+    finish(answers);
   }
 
   // Phím tắt: 1–6 chọn phương án, Enter/→ sang câu kế
   React.useEffect(() => {
     if (phase !== "running" || !current) return;
     const onKey = (e: KeyboardEvent) => {
+      if (submitOpen || exitOpen) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT")) return;
       const n = Number(e.key);
       if (n >= 1 && n <= current.options.length) {
         e.preventDefault();
         choose(current.options[n - 1].id);
+      } else if (e.key === "ArrowLeft" && kind !== "practice" && index > 0) {
+        e.preventDefault();
+        go(index - 1);
       } else if ((e.key === "Enter" || e.key === "ArrowRight") && (answers[current.id] || kind !== "practice")) {
         if (e.key === "Enter" && t?.tagName === "BUTTON") return; // để nút tự xử lý
         e.preventDefault();
@@ -255,7 +267,7 @@ function Inner({ pool, passages, kind, level, skill, wrongMode, backHref, fixedS
 
   /* ───────────── RESULT ───────────── */
   if (phase === "result" && session) {
-    return <Result session={session} answers={answers} kind={kind} level={level} passages={passages} backHref={backHref} onRetry={start} />;
+    return <Result session={session} marked={marked} answers={answers} kind={kind} level={level} passages={passages} backHref={backHref} onRetry={start} />;
   }
 
   /* ───────────── RUNNING ───────────── */
@@ -304,14 +316,14 @@ function Inner({ pool, passages, kind, level, skill, wrongMode, backHref, fixedS
               <li key={o.id}>
                 <button
                   type="button"
-                  disabled={!!answer}
+                  disabled={!!answer && kind === "practice"}
                   onClick={() => choose(o.id)}
                   aria-pressed={picked}
                   className={cn(
                     "nc-touch flex w-full items-start gap-3 rounded-lg border px-3 py-3 text-left transition-colors",
                     !answer && "border-border hover:bg-muted",
                     answer && !showFeedback && picked && "border-primary bg-muted",
-                    answer && !showFeedback && !picked && "border-border opacity-70",
+                    answer && !showFeedback && !picked && "border-border hover:bg-muted",
                     showFeedback && isRight && "border-success bg-[color-mix(in_oklab,var(--success)_12%,var(--card))]",
                     showFeedback && picked && !isRight && "nc-shake border-danger bg-[color-mix(in_oklab,var(--danger)_12%,var(--card))]",
                     showFeedback && !picked && !isRight && "border-border opacity-60",
@@ -344,17 +356,60 @@ function Inner({ pool, passages, kind, level, skill, wrongMode, backHref, fixedS
         ) : null}
       </Card>
 
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <Button variant="ghost" onClick={() => setExitOpen(true)}>
           Thoát
         </Button>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap justify-end gap-2">
+          {kind !== "practice" ? (
+            <>
+              <Button variant="outline" aria-pressed={!!marked[current.id]} onClick={() => setMarked((m) => ({ ...m, [current.id]: !m[current.id] }))}>
+                {marked[current.id] ? "Bỏ đánh dấu" : "Đánh dấu xem lại"}
+              </Button>
+              {index > 0 ? <Button variant="outline" onClick={() => go(index - 1)}>Câu trước</Button> : null}
+            </>
+          ) : null}
           {kind !== "practice" && !answer ? <Button variant="outline" onClick={next}>{isLast ? "Bỏ trống & nộp bài" : "Bỏ qua câu này"}</Button> : null}
           {(answer || kind === "practice") ? (
             <Button disabled={kind === "practice" && !answer} onClick={next}>{isLast ? "Nộp bài" : "Câu tiếp"}</Button>
           ) : null}
         </div>
       </div>
+      {kind !== "practice" && session ? (
+        <nav aria-label="Danh sách câu">
+          <ol className="flex flex-wrap justify-center gap-1.5">
+            {session.questions.map((q, i) => (
+              <li key={q.id}>
+                <button
+                  type="button"
+                  onClick={() => go(i)}
+                  aria-current={i === index ? "step" : undefined}
+                  aria-label={`Câu ${i + 1}, ${answers[q.id] ? "đã trả lời" : "chưa trả lời"}${marked[q.id] ? ", đã đánh dấu" : ""}`}
+                  className={cn(
+                    "relative h-10 w-10 rounded-lg border text-sm font-semibold tabular-nums",
+                    answers[q.id] ? "border-primary bg-muted" : "border-border",
+                    i === index && "ring-2 ring-primary",
+                  )}
+                >
+                  {i + 1}
+                  {marked[q.id] ? <span aria-hidden="true" className="absolute right-0.5 top-0 text-warning">★</span> : null}
+                </button>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      ) : null}
+      <ConfirmDialog
+        open={submitOpen}
+        onCancel={() => setSubmitOpen(false)}
+        onConfirm={() => {
+          setSubmitOpen(false);
+          finish(answers);
+        }}
+        title="Nộp bài?"
+        message={`Còn ${unanswered} câu chưa trả lời, ${markedCount} câu đang đánh dấu xem lại.`}
+        confirmLabel="Nộp bài"
+      />
       <p className="text-center text-xs text-muted-foreground">Phím tắt: 1–{current.options.length} chọn đáp án · Enter/→ câu tiếp</p>
       <ConfirmDialog
         open={exitOpen}
@@ -386,9 +441,9 @@ function Script({ passage }: { passage: QuizPassage }) {
 }
 
 function Result({
-  session, answers, kind, level, passages, backHref, onRetry,
+  session, answers, marked, kind, level, passages, backHref, onRetry,
 }: {
-  session: Session; answers: Record<string, Answer>; kind: QuizKind; level: Level | "mixed";
+  session: Session; answers: Record<string, Answer>; marked: Record<string, boolean>; kind: QuizKind; level: Level | "mixed";
   passages: Record<string, QuizPassage>; backHref: string; onRetry: () => void;
 }) {
   const records: AnswerRecord[] = session.questions.map((q) => ({
@@ -398,6 +453,7 @@ function Result({
   const durationSec = Math.round((Date.now() - session.startedAt) / 1000);
   const sections = kind === "mock" && level !== "mixed" ? summarizeBySection(level, score.bySkill) : null;
   const wrong = session.questions.filter((q) => !answers[q.id]?.correct);
+  const review = session.questions.filter((q) => !answers[q.id]?.correct || marked[q.id]);
   const pct = Math.round(score.ratio * 100);
   const officialMax = level !== "mixed" ? JLPT_OFFICIAL[level].totalMax : 0;
 
@@ -440,19 +496,20 @@ function Result({
         </Card>
       ) : null}
 
-      {wrong.length > 0 ? (
+      {review.length > 0 ? (
         <Card>
-          <CardTitle>Các câu cần xem lại ({wrong.length})</CardTitle>
-          <p className="mt-1 text-xs text-muted-foreground">Những câu này đã được lưu vào “Câu sai” để làm lại sau.</p>
+          <CardTitle>Các câu cần xem lại ({review.length})</CardTitle>
+          <p className="mt-1 text-xs text-muted-foreground">Gồm câu sai và câu bạn đánh dấu. {wrong.length > 0 ? "Câu bạn trả lời sai đã được lưu vào “Câu sai” để làm lại sau (câu bỏ trống thì không)." : ""}</p>
           <ol className="mt-3 space-y-4">
-            {wrong.map((q) => {
+            {review.map((q) => {
               const a = answers[q.id];
               const chosen = q.options.find((o) => o.id === a?.chosen);
               const right = q.options.find((o) => o.id === q.correct_option_id);
               return (
                 <li key={q.id} className="border-t border-border pt-3 first:border-0 first:pt-0">
                   <Ja text={q.stem} as="p" className="text-lg" />
-                  <p className="mt-1 text-sm">Bạn chọn: {chosen ? <Ja text={chosen.text} className="text-danger" /> : <em>bỏ trống</em>}</p>
+                  {marked[q.id] ? <p className="text-xs text-warning">★ Bạn đã đánh dấu câu này</p> : null}
+                  <p className="mt-1 text-sm">Bạn chọn: {chosen ? <Ja text={chosen.text} className={a?.correct ? "text-success" : "text-danger"} /> : <em>bỏ trống</em>}</p>
                   <p className="text-sm">Đáp án đúng: {right ? <Ja text={right.text} className="font-medium text-success" /> : null}</p>
                   <p className="mt-1 text-sm text-muted-foreground">{q.explanation_vi}</p>
                   {q.passage_id && passages[q.passage_id]?.kind === "listening" ? <Script passage={passages[q.passage_id]} /> : null}

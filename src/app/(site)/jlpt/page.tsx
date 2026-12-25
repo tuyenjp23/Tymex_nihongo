@@ -9,14 +9,60 @@ import { SeenBar } from "@/components/content/seen-bar";
 import { ButtonLink } from "@/components/ui/button";
 import { SceneBanner } from "@/components/art/scene-banner";
 import { SCENES, type SceneId } from "@/config/japan-photos";
+import Link from "next/link";
+import { Tabs } from "@/components/ui/tabs";
+import { StudyPlan } from "@/components/jlpt/study-plan";
+import { StatsPanel } from "@/components/jlpt/stats-panel";
+import type { ExamSkill } from "@/config/jlpt";
 
 const LEVEL_JA: Record<string, string> = { N5: "入門", N4: "初級", N3: "中級", N2: "上級", N1: "最上級" };
 
 export const metadata = { title: "Luyện thi JLPT" };
 
+const SKILL_TABS: { id: string; label: string; skills: ExamSkill[] }[] = [
+  { id: "vocab", label: "Từ vựng – Chữ Hán", skills: ["vocabulary", "kanji"] },
+  { id: "grammar", label: "Ngữ pháp", skills: ["grammar"] },
+  { id: "reading", label: "Đọc hiểu", skills: ["reading"] },
+  { id: "listening", label: "Nghe", skills: ["listening"] },
+];
+
 export default async function JlptPage() {
   await ensureModule("jlpt");
   const [vocab, kanji, grammar, questions] = await Promise.all([getVisible("vocabulary"), getVisible("kanji"), getVisible("grammar"), getVisible("questions")]);
+  const skillLinks = (skills: ExamSkill[]) => (
+    <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+      {LEVELS.flatMap((l) =>
+        skills.map((s) => {
+          const n = questions.filter((q) => q.level === l && q.skill === s).length;
+          return n === 0 ? null : (
+            <li key={`${l}-${s}`}>
+              <Link href={`/quiz?level=${l}&skill=${s}&kind=practice`} className="nc-touch flex items-center justify-between gap-2 rounded-lg border border-border bg-card px-3 py-2.5 text-sm hover:bg-muted">
+                <span className="font-semibold">{l}{skills.length > 1 ? ` · ${s === "kanji" ? "Chữ Hán" : "Từ vựng"}` : ""}</span>
+                <Badge tone="primary">{n} câu</Badge>
+              </Link>
+            </li>
+          );
+        }),
+      )}
+    </ul>
+  );
+  const tabs = [
+    ...SKILL_TABS.map((t) => ({ id: t.id, label: t.label, content: skillLinks(t.skills) })),
+    {
+      id: "mock",
+      label: "Đề thi thử",
+      content: (
+        <>
+          <p className="mb-3 text-sm text-muted-foreground">Đồng hồ đếm ngược rút gọn, đánh dấu câu để xem lại, kết quả theo phần. Chỉ là tỉ lệ đúng thô.</p>
+          <div className="flex flex-wrap gap-2">
+            {LEVELS.map((l) => <ButtonLink key={l} href={`/quiz?level=${l}&kind=mock`} variant="outline">Thi thử {l}</ButtonLink>)}
+          </div>
+        </>
+      ),
+    },
+  ];
+  const stems = Object.fromEntries(questions.map((q) => [q.id, q.stem]));
+
   return (
     <>
       <PageHeader
@@ -59,12 +105,26 @@ export default async function JlptPage() {
                   </dl>
                   <div className="mt-3"><SeenBar level={l} total={nVocab + nKanji + nGrammar} label="Đã xem" /></div>
                   <ButtonLink href={`/jlpt/${l}`} className="mt-4">Vào cấp {l}</ButtonLink>
+                  <div className="mt-2 grid grid-cols-2 gap-2">
+                    <ButtonLink href={`/quiz?level=${l}&kind=mock`} variant="outline" size="sm" aria-label={`Luyện đề ${l}`}>Luyện đề</ButtonLink>
+                    <ButtonLink href="/review" variant="ghost" size="sm" aria-label={`Ôn tập ${l}`}>Ôn tập</ButtonLink>
+                  </div>
                 </div>
               </Card>
             </li>
           );
         })}
       </ul>
+
+      <section className="mt-[calc(var(--gap)*2)]" aria-labelledby="jlpt-skill-title">
+        <h2 id="jlpt-skill-title" className="mb-3 text-xl font-bold tracking-tight">Luyện theo kỹ năng</h2>
+        <Tabs tabs={tabs} />
+      </section>
+
+      <div className="mt-[calc(var(--gap)*2)] grid gap-[var(--gap)] lg:grid-cols-2">
+        <StudyPlan />
+        <StatsPanel stems={stems} />
+      </div>
 
       <section className="mt-[calc(var(--gap)*2)]" aria-labelledby="jlpt-history-title">
         <h2 id="jlpt-history-title" className="text-xl font-bold tracking-tight">JLPT qua các năm (2010–nay)</h2>

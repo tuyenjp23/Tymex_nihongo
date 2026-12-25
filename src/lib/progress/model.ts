@@ -79,6 +79,8 @@ export const ProgressSchema = z.object({
   goals: z.object({ minutes: z.number().min(1).max(600), xp: z.number().min(10).max(5000) }),
   /** Điểm luyện nói (mục 5): thêm sau, mặc định rỗng để dữ liệu cũ vẫn đọc được. */
   speaking: z.record(z.string(), SpeakingSchema).default({}),
+  /** Kế hoạch ôn thi (cấp + ngày thi); dữ liệu cũ chưa có thì là null. */
+  plan: z.object({ level: z.enum(["N5", "N4", "N3", "N2", "N1"]), examDate: dateStr, at: z.string() }).nullable().default(null),
 });
 export type Progress = z.infer<typeof ProgressSchema>;
 export type QuizResultRecord = z.infer<typeof QuizSchema>;
@@ -102,6 +104,7 @@ export function emptyProgress(now: string = new Date().toISOString()): Progress 
     badges: {},
     games: {},
     speaking: {},
+    plan: null,
     goals: { minutes: 15, xp: 100 },
   };
 }
@@ -213,6 +216,10 @@ export function recordSpeaking(p: Progress, key: string, score: number, now: str
   const cur = p.speaking[key];
   const best = Math.max(cur?.best ?? 0, Math.round(score));
   return touch({ ...p, speaking: { ...p.speaking, [key]: { best, at: now, tries: (cur?.tries ?? 0) + 1 } } }, now);
+}
+
+export function setStudyPlan(p: Progress, plan: { level: NonNullable<Progress["plan"]>["level"]; examDate: string }, now: string = new Date().toISOString()): Progress {
+  return touch({ ...p, plan: { ...plan, at: now } }, now);
 }
 
 export function addQuizResult(p: Progress, q: QuizResultRecord, now?: string): Progress {
@@ -339,6 +346,7 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     seen,
     lessons,
     speaking,
+    plan: !a.plan ? b.plan : !b.plan ? a.plan : b.plan.at > a.plan.at ? b.plan : a.plan,
     quizzes,
     wrong,
     badges,
