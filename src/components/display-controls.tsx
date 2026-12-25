@@ -3,6 +3,7 @@ import * as React from "react";
 import { DISPLAY_EVENT, applyDisplayPrefs, readDisplayPrefs, type DisplayPrefs, type FontScale } from "@/lib/display";
 import { cn } from "@/lib/utils";
 import { Moon, Sun } from "@/components/icons";
+import { VoiceSettings } from "@/components/voice-settings";
 
 function Toggle({ pressed, onClick, children, label, className }: { pressed: boolean; onClick: () => void; children: React.ReactNode; label: string; className?: string }) {
   return (
@@ -108,6 +109,7 @@ export function DisplayControls({ defaultFurigana, variant = "bar" }: { defaultF
         <Toggle pressed={p.romaji} onClick={() => update({ romaji: !p.romaji })} label="Hiện/ẩn romaji">
           Aa
         </Toggle>
+        <VoiceSettings />
       </span>
       <button
         type="button"

@@ -4,6 +4,7 @@ import "./globals.css";
 import { getContentSettings, getTheme } from "@/lib/settings";
 import { themeToCss } from "@/lib/theme";
 import { displayInitScript } from "@/lib/display";
+import { siteUrl } from "@/lib/site-url";
 import { ToastProvider } from "@/components/ui/toast";
 import { ServiceWorkerRegister } from "@/components/sw-register";
 
@@ -21,6 +22,8 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: { default: `${theme.appName} — ${theme.appNameJa || "học tiếng Nhật"}`, template: `%s · ${theme.appName}` },
     description: theme.tagline,
+    metadataBase: new URL(siteUrl()),
+    openGraph: { type: "website", locale: "vi_VN", siteName: theme.appName, title: theme.appName, description: theme.tagline, images: ["/icons/icon-512.png"] },
     applicationName: theme.appName,
     manifest: "/manifest.webmanifest",
     icons: { icon: theme.faviconUrl ?? "/icons/icon.svg", apple: "/icons/icon-192.png" },

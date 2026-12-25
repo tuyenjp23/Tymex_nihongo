@@ -1,21 +1,17 @@
 "use client";
 import * as React from "react";
 import { stripRuby } from "@/lib/furigana";
+import { pickVoice, readVoicePrefs } from "@/lib/speech/voice";
 import { Volume2 } from "@/components/icons";
 import { cn } from "@/lib/utils";
-
-/** Cache danh sách giọng (getVoices() có thể rỗng ở lần gọi đầu). */
-function pickJapaneseVoice(): SpeechSynthesisVoice | null {
-  const voices = window.speechSynthesis.getVoices();
-  return voices.find((v) => v.lang.toLowerCase().startsWith("ja")) ?? null;
-}
 
 export function speakJapanese(text: string, rate = 0.9): boolean {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
   const u = new SpeechSynthesisUtterance(stripRuby(text));
   u.lang = "ja-JP";
-  u.rate = rate;
-  const v = pickJapaneseVoice();
+  const prefs = readVoicePrefs();
+  u.rate = rate * prefs.speed;
+  const v = pickVoice(window.speechSynthesis.getVoices(), prefs.uri);
   if (v) u.voice = v;
   window.speechSynthesis.cancel();
   window.speechSynthesis.speak(u);

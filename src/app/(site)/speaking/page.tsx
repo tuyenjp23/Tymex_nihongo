@@ -39,7 +39,7 @@ export default async function SpeakingPage({ searchParams }: { searchParams: Pro
       </FilterBar>
 
       <div className="grid gap-[var(--gap)] md:grid-cols-[18rem_1fr]">
-        <nav aria-label="Chọn hội thoại để luyện nói" className="max-h-[70vh] overflow-y-auto rounded-[var(--radius)] border border-border bg-card p-2">
+        <nav aria-label="Chọn hội thoại để luyện nói" className={cn("max-h-[70vh] overflow-y-auto rounded-[var(--radius)] border border-border bg-card p-2", cParam && "order-2 md:order-none")}>
           <ul className="space-y-1">
             {list.map((x) => (
               <li key={x.id}>
@@ -56,7 +56,8 @@ export default async function SpeakingPage({ searchParams }: { searchParams: Pro
           </ul>
         </nav>
 
-        <div>
+        {/* Trên điện thoại, khi đã chọn bài thì khung luyện nói nằm trên danh sách để không phải cuộn tìm. */}
+        <div className="min-w-0">
           {selected ? (
             <>
               <h2 className="mb-3 text-lg font-bold">{selected.title}</h2>

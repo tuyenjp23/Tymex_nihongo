@@ -245,10 +245,12 @@ export function Dashboard({ data, notice }: { data: DashboardData; notice?: Reac
 function StatRow({ p, today, goals, streak }: { p: Progress; today: string; goals: boolean; streak: boolean }) {
   const d = p.days[today] ?? { minutes: 0, xp: 0, reviews: 0 };
   const s = computeStreak(studyDaysOf(p), today, 1);
+  const spoken = Object.values(p.speaking);
+  const speakingAvg = spoken.length ? Math.round(spoken.reduce((sum, x) => sum + x.best, 0) / spoken.length) : null;
   const overall = (Math.min(1, d.minutes / Math.max(1, p.goals.minutes)) + Math.min(1, d.xp / Math.max(1, p.goals.xp))) / 2;
   return (
     <section aria-label="Hôm nay của bạn" className="space-y-2">
-      <div className="grid grid-cols-2 gap-[var(--gap)] lg:grid-cols-4">
+      <div className={cn("grid grid-cols-2 gap-[var(--gap)]", speakingAvg === null ? "lg:grid-cols-4" : "lg:grid-cols-5")}>
         {goals ? (
           <>
             <StatTile label="Mục tiêu hôm nay" icon="target" className="nc-rise">
@@ -282,6 +284,12 @@ function StatRow({ p, today, goals, streak }: { p: Progress; today: string; goal
                     : "Hôm nay chưa học — vẫn còn kịp."}
               {" "}Dài nhất: {s.longest} ngày.
             </p>
+          </StatTile>
+        ) : null}
+        {speakingAvg !== null ? (
+          <StatTile label="Điểm nói trung bình" icon="mic" className="nc-rise col-span-2 lg:col-span-1">
+            <p className="text-2xl font-bold tabular-nums">{speakingAvg}<span className="text-sm font-medium text-muted-foreground"> / 100</span></p>
+            <p className="text-xs leading-snug text-muted-foreground">Điểm cao nhất của {spoken.length} câu đã luyện (độ giống chữ).</p>
           </StatTile>
         ) : null}
       </div>

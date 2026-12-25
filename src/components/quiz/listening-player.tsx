@@ -2,6 +2,7 @@
 import * as React from "react";
 import type { QuizPassage } from "@/lib/quiz";
 import { stripRuby } from "@/lib/furigana";
+import { japaneseVoices, pickVoice, readVoicePrefs } from "@/lib/speech/voice";
 import { Button } from "@/components/ui/button";
 import { Square, Play } from "lucide-react";
 import { useSpeechSupport } from "@/components/content/speak-button";
@@ -32,11 +33,15 @@ export function ListeningPlayer({ passage }: { passage: QuizPassage }) {
     stopRef.current = false;
     setPlaying(true);
     const speakers = [...new Set(passage.script.map((l) => l.speaker))];
-    const voices = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("ja"));
+    const prefs = readVoicePrefs();
+    // Giọng người học chọn đứng đầu; người nói thứ hai dùng giọng khác nếu thiết bị có.
+    const all = japaneseVoices(window.speechSynthesis.getVoices());
+    const first = pickVoice(all, prefs.uri);
+    const voices = first ? [first, ...all.filter((v) => v !== first)] : [];
     passage.script.forEach((line, i) => {
       const u = new SpeechSynthesisUtterance(stripRuby(line.text));
       u.lang = "ja-JP";
-      u.rate = 0.9;
+      u.rate = 0.9 * prefs.speed;
       const si = speakers.indexOf(line.speaker);
       u.pitch = si % 2 === 0 ? 1 : 1.35;
       if (voices.length > 0) u.voice = voices[si % voices.length];

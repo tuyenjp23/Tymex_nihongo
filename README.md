@@ -1,8 +1,18 @@
 # Nihongo Compass — 日本語学習ラボ
 
-Nền tảng học tiếng Nhật cho người Việt: luyện thi JLPT N5–N1, hội thoại đời sống, từ vựng, Kanji, ngữ pháp, bảng chữ Hiragana/Katakana, ôn tập ngắt quãng (SM-2) và trò chơi **Kanji Quest** (có cả **Word Builder** ghép kana). Có khu quản trị `/admin` để tự thêm/sửa nội dung, đổi giao diện, bật/tắt module — không cần sửa code.
+Nền tảng học tiếng Nhật cho người Việt: luyện thi JLPT N5–N1, giao tiếp công sở có luyện nói, từ vựng, Kanji, ngữ pháp, bảng chữ Hiragana/Katakana, ôn tập ngắt quãng (SM-2) và trò chơi **Kanji Quest** (có cả **Word Builder** ghép kana). Có khu quản trị `/admin` để tự thêm/sửa nội dung, đổi giao diện, bật/tắt module — không cần sửa code.
 
-> **Đọc trước khi dùng:** toàn bộ nội dung mẫu (129 từ vựng, 88 Kanji, 26 mẫu ngữ pháp, 81 câu hỏi, 5 bộ đề, 4 bài đọc/nghe, 14 hội thoại, 18 bài học) do **AI soạn và CHƯA được người thật xác minh**. Ứng dụng luôn gắn nhãn "AI soạn – chưa xác minh" cho chúng. Câu hỏi **không phải đề thi JLPT chính thức**. Cấp N4–N1 đã có nội dung mở rộng nhưng vẫn rất ít so với một giáo trình đầy đủ. Xem mục [Những gì chưa hoàn thiện](#những-gì-chưa-hoàn-thiện).
+> **Đọc trước khi dùng:** toàn bộ nội dung mẫu (129 từ vựng, 88 Kanji, 26 mẫu ngữ pháp, 308 câu hỏi, 5 bộ đề, 36 bài đọc/nghe, 139 hội thoại, 18 bài học) do **AI soạn và CHƯA được người thật xác minh**. Ứng dụng luôn gắn nhãn "AI soạn – chưa xác minh" cho chúng. Câu hỏi **không phải đề thi JLPT chính thức**. Mỗi cấp N5–N1 có ít nhất 60 câu hỏi và 5 bài đọc, vẫn rất ít so với một giáo trình đầy đủ. Xem mục [Những gì chưa hoàn thiện](#những-gì-chưa-hoàn-thiện).
+
+---
+
+## Tính năng chính
+
+- **Giao tiếp công sở** (`/conversation`): 7 nhóm, 60 chủ đề; hội thoại có furigana/romaji/bản dịch, nghe & lặp lại, nhập vai, quiz ở 12 bài mẫu. Xem [docs/GIAO-TIEP-CONG-SO.md](docs/GIAO-TIEP-CONG-SO.md).
+- **Luyện nói** (`/speaking`): nghe mẫu (thường/chậm), ghi âm và chấm **độ giống chữ** (không đánh giá ngữ điệu), ẩn câu, shadowing, lưu điểm cao nhất; trang chủ hiện điểm trung bình. Cần Chrome/Edge (hoặc trình duyệt có nhận giọng nói), HTTPS hoặc localhost; trình duyệt có thể gửi âm thanh lên máy chủ của hãng để nhận dạng.
+- **Luyện thi JLPT** (`/jlpt`): luyện theo kỹ năng, thi thử có đồng hồ (đánh dấu câu, đổi đáp án, hỏi lại trước khi nộp), kế hoạch học theo ngày thi, thống kê theo kỹ năng và theo tuần.
+- **Giọng đọc**: chọn giọng tiếng Nhật và tốc độ bằng nút hình loa (thanh trên; điện thoại ở menu "Thêm").
+- **Cài lên màn hình chính** (PWA): nút "Thêm vào màn hình chính"; iPhone/iPad phải làm theo hướng dẫn trên Safari.
 
 ---
 
@@ -51,9 +61,9 @@ Dừng ứng dụng: bấm `Ctrl + C` trong terminal.
 |---|---|
 | `npm run dev` | Chạy để phát triển (tự nạp lại khi sửa code) |
 | `npm run build` rồi `npm start` | Chạy bản production |
-| `npm test` | Unit test (248 test, gồm cả test SQL/RLS) |
+| `npm test` | Unit test (363 test, gồm cả test SQL/RLS) |
 | `npm run test:db` | Chỉ test cơ sở dữ liệu (SQL + RLS, chạy trên PostgreSQL trong bộ nhớ, không cần Supabase) |
-| `npm run test:e2e` | Test trình duyệt thật bằng Playwright (31 test). Lần đầu trên máy bạn: `npx playwright install chromium` |
+| `npm run test:e2e` | Test trình duyệt thật bằng Playwright (57 test). Lần đầu trên máy bạn: `npx playwright install chromium` |
 | `npm run typecheck` | Kiểm tra kiểu TypeScript |
 | `npm run validate:content` | Kiểm tra toàn bộ nội dung (cấu trúc, nguồn gốc, liên kết, file ảnh). Thêm `-- data` để kiểm tra thư mục `data/` của Admin |
 | `npm run seed:sql` | Tạo lại `supabase/seed.sql` từ `content/seed` |
@@ -143,6 +153,7 @@ Khi đã dùng Supabase, `ADMIN_PASSWORD` và `SESSION_SECRET` không còn đư�
 - **Phải dùng Supabase khi deploy** lên nền tảng serverless như Vercel: ổ đĩa ở đó chỉ đọc nên chế độ "local" (ghi file vào `data/`) không hoạt động. Ứng dụng chạy local-mode chỉ phù hợp trên máy bạn hoặc một máy chủ có ổ đĩa ghi được.
 - Với Vercel: đưa mã lên GitHub (đã có `.gitignore` chặn `.env.local`, `data/`), tạo project từ repo, thêm hai biến môi trường `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY`, rồi Deploy. Trong Supabase, mục **Authentication → URL Configuration** thêm địa chỉ site của bạn vào "Site URL"/"Redirect URLs".
 - Chi phí: gói miễn phí của Supabase/Vercel có giới hạn riêng và có thể thay đổi — xem trang giá hiện hành của từng bên trước khi quyết định. Ứng dụng không có tính năng AI trả phí nào đang chạy.
+- Nếu dùng tên miền riêng, đặt thêm `NEXT_PUBLIC_SITE_URL=https://ten-mien-cua-ban` để sitemap, robots và Open Graph trỏ đúng địa chỉ.
 - Ứng dụng có thể "cài" như app (PWA) trên điện thoại/máy tính; khi mất mạng chỉ hiện trang thông báo ngoại tuyến, **chưa học được offline**.
 
 ---
@@ -185,13 +196,16 @@ Sổ nguồn (`/sources` và `/admin/content/sources`) liệt kê các nguồn �
 
 **Nội dung**
 - Toàn bộ nội dung do AI soạn, chưa có người xác minh; cần giáo viên/người bản ngữ rà soát trước khi dùng dạy thật. Cách rà soát: mở từng mục trong Admin, sửa nếu sai, rồi đổi trạng thái sang "Đã xác minh" kèm tên bạn và ngày.
-- Lượng nội dung nhỏ: N5 có 39 câu hỏi, N4 có 14, N3 có 10, N2 và N1 mỗi cấp 9 câu; từ vựng N4–N1 chỉ 11–26 từ mỗi cấp. Chưa có bộ từ vựng/Kanji/ngữ pháp đầy đủ theo cấp (JLPT hiện không công bố danh sách chính thức nên không có "danh sách chuẩn" để đối chiếu).
+- Lượng nội dung nhỏ: câu hỏi N5 61, N4 66, N3 60, N2 61, N1 60; từ vựng tự soạn N4–N1 chỉ 11–26 từ mỗi cấp. Chưa có bộ từ vựng/Kanji/ngữ pháp đầy đủ theo cấp (JLPT hiện không công bố danh sách chính thức nên không có "danh sách chuẩn" để đối chiếu).
+- Câu hỏi bổ sung cho luyện thi chưa gắn với mục từ/Kanji/ngữ pháp: trả lời sai thì vào danh sách "Câu sai", nhưng không vào lịch ôn SM-2. Chưa có bộ đề soạn sẵn cho các câu này.
+- Công sở: quiz mới có ở 12/139 hội thoại (đáp án quiz chưa có furigana), 4 hội thoại chưa gán nhóm, chưa có "podcast" nghe liên tục.
 - Mô-đun Hiragana/Katakana (bảng chữ, luyện nhận mặt chữ) đã có; chưa có bài tập tập viết nét bằng tay.
 - Phần nghe dùng giọng đọc có sẵn của trình duyệt (chất lượng tùy máy/trình duyệt, có thể không có giọng tiếng Nhật); chưa có file âm thanh thu sẵn.
 - "Bộ đề" (`quiz_sets`) soạn được trong Admin (chọn câu hỏi từ kho, thứ tự, trộn hay không). Bộ đề dùng câu hỏi do AI soạn nên cũng mang nhãn chưa xác minh.
 
 **Kiểm chứng**
 - `SupabaseStore`, đăng ký/đăng nhập học viên, đăng nhập admin bằng Supabase và đồng bộ tiến độ `/api/progress` **chưa được chạy trên Supabase thật**. SQL, RLS và trigger đã được test; phần nối giữa ứng dụng và Supabase Auth thì chưa.
+- Nhận giọng nói chỉ được test bằng bản giả lập; chưa thử với micro thật. Nút cài lên màn hình chính chưa thử trên điện thoại thật.
 - Chưa test trên Safari/Firefox và điện thoại thật; test trình duyệt chạy trên Chromium (cả khung desktop và khung điện thoại).
 - Chưa kiểm tra bằng trình đọc màn hình thật; chỉ áp dụng các thực hành cơ bản (nhãn, focus, tương phản, `prefers-reduced-motion`).
 
@@ -201,8 +215,8 @@ Sổ nguồn (`/sources` và `/admin/content/sources`) liệt kê các nguồn �
 - Bảo vệ chỉnh sửa đồng thời: nếu hai admin mở cùng một mục/cấu hình, người lưu sau bị báo "đã được người khác lưu" và phải tải bản mới. Ở chế độ Supabase việc kiểm tra và ghi là hai bước riêng (khoảng hở cỡ mili-giây), chưa khóa ở mức cơ sở dữ liệu.
 - Khôi phục từ file sao lưu (`/admin/import-export`): chạy thử trước, ghi tất cả hoặc không ghi gì, chỉ thêm/cập nhật theo ID và **không bao giờ xóa** mục hiện có. Chưa thử trên Supabase thật.
 - Lịch sử cấu hình giữ 25 phiên bản gần nhất ở cả hai chế độ (Supabase tự dọn bằng migration `20261023000001`, chưa chạy thử trên Supabase thật).
-- Trang `/progress` và trang chủ gửi danh sách mục đầy đủ xuống trình duyệt; với bộ dữ liệu rất lớn (hàng chục nghìn mục) cần phân trang.
-- Trang "không tồn tại" trả mã HTTP 200 (do màn hình tải) dù hiển thị nội dung 404 — không ảnh hưởng người dùng nhưng công cụ tìm kiếm có thể coi là trang thường.
+- Trang `/progress` và `/jlpt` gửi toàn bộ đề bài câu hỏi xuống trình duyệt; khi ngân hàng câu hỏi lớn hơn nhiều cần tải theo nhu cầu.
+- Sitemap không liệt kê từng từ vựng/Kanji (chỉ trang danh sách).
 - Word Builder chỉ dùng từ có cách đọc là kana thuần, 2–6 mảnh; từ khác bị bỏ qua. Chưa kiểm thử kéo-thả bằng điện thoại thật (nhấn chọn mảnh thì đã test).
 - Cookie phiên admin chỉ gắn cờ `secure` khi chạy sau HTTPS (đúng cho deploy; chạy `http://localhost` thì không).
 - Chế độ AI (soạn nội dung bằng AI) **chưa được xây dựng**; biến `AI_PROVIDER_API_KEY` trong `.env.example` hiện không được dùng.
