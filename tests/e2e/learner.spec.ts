@@ -13,8 +13,8 @@ test("điều hướng chính: các trang module mở được và có tiêu đ�
     ["Từ vựng", "Từ vựng"],
     ["Kanji", "Kanji"],
     ["Ngữ pháp", "Ngữ pháp"],
-    ["Giao tiếp", "Giao tiếp thực tế"],
-    ["Luyện thi JLPT", "Luyện thi JLPT"],
+    ["Công sở", "Giao tiếp thực tế"],
+    ["Luyện thi", "Luyện thi JLPT"],
     ["Nguồn học liệu", "Nguồn học liệu"],
   ] as const) {
     await page.getByRole("navigation", { name: "Điều hướng chính" }).getByRole("link", { name, exact: true }).click();

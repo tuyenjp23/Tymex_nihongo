@@ -90,9 +90,9 @@ function StatTile({ label, icon, children, className }: { label: string; icon: s
 
 function nextCta(p: Progress | null, data: DashboardData): { href: string; label: string; hint: string } {
   const l = pickNextLesson(p ?? emptyProgressLike, data);
-  if (!l) return { href: "/jlpt/N5", label: "Tiếp tục học", hint: "Chọn cấp độ để bắt đầu" };
+  if (!l) return { href: "/jlpt/N5", label: "Học bài hôm nay", hint: "Chọn cấp độ để bắt đầu" };
   const started = p?.lessons[l.id]?.status === "started";
-  return { href: `/lessons/${l.id}`, label: "Tiếp tục học", hint: `${started ? "Đang dở" : "Bài tiếp theo"}: ${l.title}` };
+  return { href: `/lessons/${l.id}`, label: "Học bài hôm nay", hint: `${started ? "Đang dở" : "Bài tiếp theo"}: ${l.title}` };
 }
 // Khi chưa tải xong tiến độ: coi như chưa học gì → gợi ý bài đầu tiên
 const emptyProgressLike = { lessons: {} } as unknown as Progress;
@@ -115,9 +115,9 @@ function Hero({ data, progress, notice }: { data: DashboardData; progress: Progr
             {cta.label}
             <Icon name="zap" size={18} />
           </ButtonLink>
-          {data.enabledNav.includes("review") ? (
-            <ButtonLink href="/review" size="lg" variant="outline" className="!border-white/40 !bg-white/10 !text-white hover:!bg-white/20">
-              Ôn tập
+          {data.enabledNav.includes("conversation") ? (
+            <ButtonLink href="/conversation" size="lg" variant="outline" className="!border-white/40 !bg-white/10 !text-white hover:!bg-white/20">
+              Xem chủ đề
             </ButtonLink>
           ) : null}
           <span className="basis-full text-xs text-white/75 sm:basis-auto sm:max-w-xs sm:truncate" title={cta.hint}>{cta.hint}</span>

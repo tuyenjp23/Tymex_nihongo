@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Noto_Sans, Noto_Sans_JP } from "next/font/google";
 import "./globals.css";
 import { getContentSettings, getTheme } from "@/lib/settings";
 import { themeToCss } from "@/lib/theme";
@@ -10,6 +11,10 @@ import { ServiceWorkerRegister } from "@/components/sw-register";
 // mỗi khi lưu → dùng ISR (revalidate đặt ở (site)/layout.tsx) thay cho force-dynamic:
 // trang học viên được cache ở CDN, còn thay đổi từ admin vẫn làm mới cache ngay khi lưu.
 // Khu /admin và /account tự khai force-dynamic ở segment của chúng để luôn động.
+
+// Font được tải lúc build và tự lưu cùng ứng dụng (không gọi CDN lúc chạy). Noto Sans có dấu tiếng Việt; Noto Sans JP cho Kanji/Kana.
+const notoVi = Noto_Sans({ subsets: ["latin", "vietnamese"], weight: ["400", "500", "700"], variable: "--font-noto-vi", display: "swap" });
+const notoJp = Noto_Sans_JP({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-noto-jp", display: "swap", preload: false });
 
 export async function generateMetadata(): Promise<Metadata> {
   const theme = await getTheme();
@@ -35,7 +40,7 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const [theme, content] = await Promise.all([getTheme(), getContentSettings()]);
   return (
-    <html lang="vi" suppressHydrationWarning>
+    <html lang="vi" suppressHydrationWarning className={`${notoVi.variable} ${notoJp.variable}`}>
       <head>
         {/* CSS này do themeToCss sinh ra từ cài đặt đã qua Zod (chỉ màu hex/số/enum) — không chứa dữ liệu tự do. */}
         <style id="nc-theme" dangerouslySetInnerHTML={{ __html: themeToCss(theme) }} />

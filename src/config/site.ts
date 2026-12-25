@@ -5,7 +5,7 @@
 export const siteConfig = {
   name: "Nihongo Compass",
   nameJa: "日本語学習ラボ",
-  tagline: "Học tiếng Nhật toàn diện cho người Việt — từ JLPT N5 đến N1",
+  tagline: "Tiếng Nhật giao tiếp cho người đi làm & luyện thi JLPT",
   description:
     "Nền tảng học tiếng Nhật cho người Việt: luyện thi JLPT, giao tiếp thực tế, từ vựng, Kanji, ngữ pháp và trò chơi ghi nhớ.",
   locale: "vi",

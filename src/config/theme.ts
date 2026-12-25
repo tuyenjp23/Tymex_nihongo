@@ -31,12 +31,13 @@ export const FONT_STACKS = {
   body: {
     // Font có đủ dấu tiếng Việt đứng ĐẦU (Segoe UI, Roboto, Noto Sans, Helvetica/Arial), font Nhật đứng sau để trình duyệt chỉ dùng chúng cho Kanji/Kana.
     // Nếu để font Nhật (Yu Gothic UI, Meiryo, Hiragino) đứng đầu, Windows/macOS hiển thị sai các chữ có 2 dấu như "ồ", "ế" (dấu tách rời khỏi chữ).
-    sans: '"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans JP",sans-serif',
+    // Noto Sans (có đủ dấu tiếng Việt, tải qua next/font trong layout.tsx) đứng đầu; font Nhật đứng sau.
+    sans: 'var(--font-noto-vi),"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo",var(--font-noto-jp),"Noto Sans JP",sans-serif',
     serif: '"Noto Serif",Georgia,"Times New Roman","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif',
     rounded: '"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,system-ui,"Hiragino Maru Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",sans-serif',
   },
   jp: {
-    gothic: '"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif',
+    gothic: 'var(--font-noto-jp),"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif',
     mincho: '"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif',
     kyokasho:
       '"UD Digi Kyokasho N-R","UD Digi Kyokasho NK-R","UD デジタル 教科書体 N-R","Kyokasho ICA","Hiragino Mincho ProN","Yu Mincho",serif',

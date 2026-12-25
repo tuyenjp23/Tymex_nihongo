@@ -85,7 +85,8 @@ export function AppShell({
 }) {
   const pathname = usePathname();
   const [drawer, setDrawer] = React.useState(false);
-  const bottom = nav.slice(0, 4);
+  // Năm mục đầu của menu lên thanh dưới; phần còn lại vào nút "Thêm".
+  const bottom = nav.slice(0, 5);
 
   return (
     <div className="min-h-dvh md:grid md:grid-cols-[16rem_1fr]">
@@ -157,7 +158,7 @@ export function AppShell({
 
       {/* Thanh dưới (điện thoại) */}
       <nav aria-label="Điều hướng nhanh" className="nc-no-print fixed inset-x-0 bottom-0 z-40 border-t border-border-soft bg-card shadow-[0_-6px_20px_-12px_rgb(32_43_80/0.25)] md:hidden">
-        <ul className="grid grid-cols-5">
+        <ul className="grid grid-cols-6">
           {bottom.map((n) => {
             const active = isActive(pathname, n.href);
             return (
