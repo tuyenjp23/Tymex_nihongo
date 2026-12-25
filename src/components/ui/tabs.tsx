@@ -29,7 +29,7 @@ export function Tabs({ tabs, initial, className }: { tabs: TabDef[]; initial?: s
 
   return (
     <div className={className}>
-      <div role="tablist" className="flex gap-1 overflow-x-auto border-b border-border" aria-orientation="horizontal">
+      <div role="tablist" className="flex flex-wrap gap-x-1 border-b border-border" aria-orientation="horizontal">
         {tabs.map((t, i) => (
           <button
             key={t.id}
@@ -45,7 +45,7 @@ export function Tabs({ tabs, initial, className }: { tabs: TabDef[]; initial?: s
             onClick={() => setActive(t.id)}
             onKeyDown={(e) => onKey(e, i)}
             className={cn(
-              "nc-touch -mb-px whitespace-nowrap border-b-2 px-4 py-2 text-sm font-medium",
+              "nc-touch -mb-px whitespace-nowrap border-b-2 px-3 py-2 text-sm sm:px-4 font-medium",
               active === t.id ? "border-primary text-primary" : "border-transparent text-muted-foreground hover:text-foreground",
             )}
           >

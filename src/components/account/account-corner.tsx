@@ -117,11 +117,11 @@ export function AccountCorner({ onInk = false, onNavigate }: { onInk?: boolean; 
             </Link>
           ) : null}
           <p className={cn("text-xs leading-relaxed", me.isAdmin && "mt-1.5", subText)}>Đăng nhập để đồng bộ tiến độ học giữa các thiết bị.</p>
-          <div className="mt-2 flex items-center gap-2">
+          <div className="mt-2 flex flex-wrap items-center gap-2">
             <Link
               href="/account"
               onClick={onNavigate}
-              className="nc-touch inline-flex h-9 items-center rounded-lg bg-accent px-3.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-[color-mix(in_oklab,var(--accent)_88%,black)]"
+              className="nc-touch inline-flex h-9 items-center whitespace-nowrap rounded-lg bg-accent px-3.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-[color-mix(in_oklab,var(--accent)_88%,black)]"
             >
               Đăng nhập
             </Link>
@@ -129,7 +129,7 @@ export function AccountCorner({ onInk = false, onNavigate }: { onInk?: boolean; 
               href="/account"
               onClick={onNavigate}
               className={cn(
-                "nc-touch inline-flex h-9 items-center rounded-lg border px-3.5 text-sm font-semibold transition-colors",
+                "nc-touch inline-flex h-9 items-center whitespace-nowrap rounded-lg border px-3.5 text-sm font-semibold transition-colors",
                 onInk ? "border-white/25 text-white hover:bg-white/10" : "border-border bg-card hover:bg-muted",
               )}
             >

@@ -45,6 +45,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {/* CSS này do themeToCss sinh ra từ cài đặt đã qua Zod (chỉ màu hex/số/enum) — không chứa dữ liệu tự do. */}
         <style id="nc-theme" dangerouslySetInnerHTML={{ __html: themeToCss(theme) }} />
         <script dangerouslySetInnerHTML={{ __html: displayInitScript(content.defaultFurigana) }} />
+        {/* Bắt sự kiện cài đặt sớm: Chrome có thể phát beforeinstallprompt trước khi React gắn xong. Script nhỏ, không có dữ liệu người dùng. */}
+        <script dangerouslySetInnerHTML={{ __html: "window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__ncInstallPrompt=e;});" }} />
       </head>
       <body>
         <ToastProvider>{children}</ToastProvider>

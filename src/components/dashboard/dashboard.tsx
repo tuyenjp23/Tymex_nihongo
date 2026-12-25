@@ -107,7 +107,7 @@ function Hero({ data, progress, notice }: { data: DashboardData; progress: Progr
       <div className="relative z-10 flex min-h-[19rem] max-w-2xl flex-col justify-end gap-4 px-6 py-8 sm:min-h-[22rem] sm:px-10 sm:py-10">
         <h1>
           <span className="nc-eyebrow !text-gold">Chào mừng đến {data.appName}</span>
-          <span lang="ja" className="nc-display-ja mt-3 block text-[2rem] leading-[1.25] text-white sm:text-[2.75rem]"><span className="inline-block">日本語を、</span><span className="nc-sunset-text inline-block">もっと楽しく。</span></span>
+          <span lang="ja" className="nc-display-ja mt-3 block text-[length:clamp(1.5rem,8.2vw,2rem)] leading-[1.25] text-white sm:text-[2.75rem]"><span className="inline-block">日本語を、</span><span className="nc-sunset-text inline-block">もっと楽しく。</span></span>
         </h1>
         <p className="max-w-lg text-sm leading-relaxed text-white/85 sm:text-base">{data.tagline}</p>
         <div className="flex flex-wrap items-center gap-3">

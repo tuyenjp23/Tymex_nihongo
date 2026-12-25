@@ -1,4 +1,5 @@
 "use client";
+import { InstallApp } from "@/components/install-app";
 import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -109,6 +110,9 @@ export function AppShell({
         <nav aria-label="Điều hướng chính" className="flex-1">
           <NavList nav={nav} pathname={pathname} onInk />
         </nav>
+        <div className="px-2">
+          <InstallApp variant="onInk" />
+        </div>
         <div className="space-y-2 px-2 text-xs text-ink-foreground/70">
           <div className="nc-seigaiha h-10 rounded-md opacity-70" aria-hidden="true" />
           <p className="leading-relaxed">Nội dung do AI soạn cần được giáo viên rà soát. Xem trang “Nguồn học liệu”.</p>
@@ -166,11 +170,11 @@ export function AppShell({
                 <Link
                   href={n.href}
                   aria-current={active ? "page" : undefined}
-                  className={cn("relative flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 text-[11px] font-medium", active ? "font-semibold text-primary" : "text-muted-foreground")}
+                  className={cn("relative flex min-h-14 flex-col items-center justify-center gap-0.5 px-0.5 text-center text-[10px] font-medium leading-tight min-[360px]:text-[11px]", active ? "font-semibold text-primary" : "text-muted-foreground")}
                 >
                   {active ? <span aria-hidden="true" className="absolute inset-x-5 top-0 h-[3px] rounded-b-full bg-accent" /> : null}
                   <Icon name={n.icon} size={20} />
-                  <span className="max-w-full truncate">{n.label}</span>
+                  <span className="max-w-full">{n.label}</span>
                 </Link>
               </li>
             );
@@ -179,7 +183,7 @@ export function AppShell({
             <button
               type="button"
               onClick={() => setDrawer(true)}
-              className="flex min-h-14 w-full flex-col items-center justify-center gap-0.5 px-1 text-[11px] font-medium text-muted-foreground"
+              className="flex min-h-14 w-full flex-col items-center justify-center gap-0.5 px-0.5 text-center text-[10px] font-medium leading-tight min-[360px]:text-[11px] text-muted-foreground"
             >
               <Menu size={20} aria-hidden="true" />
               Thêm
@@ -191,6 +195,10 @@ export function AppShell({
       <Dialog open={drawer} onClose={() => setDrawer(false)} title="Menu" variant="drawer">
         <div className="mb-4">
           <AccountCorner onNavigate={() => setDrawer(false)} />
+        </div>
+        <div className="mb-4">
+          {/* Không đóng menu khi bấm: đóng sẽ gỡ nút khỏi màn hình trước khi hộp hướng dẫn mở. */}
+          <InstallApp />
         </div>
         <div className="mb-4 rounded-lg border border-border-soft bg-muted p-3">
           <p className="mb-2 text-xs font-medium text-muted-foreground">Hiển thị</p>
