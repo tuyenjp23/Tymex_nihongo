@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { ensureModule, getSourcesMap, getVisibleById } from "@/lib/content";
 import { PageHeader } from "@/components/ui/card";
+import { ButtonLink } from "@/components/ui/button";
 import { Badge, LevelBadge } from "@/components/ui/badge";
 import { Ja } from "@/components/ja";
 import { Provenance } from "@/components/content/provenance";
@@ -133,6 +134,7 @@ export default async function ConversationDetail({ params }: { params: Promise<{
           </span>
         }
         title={c.title}
+        actions={<ButtonLink href={`/speaking?c=${encodeURIComponent(c.id)}`} variant="outline">Luyện nói bài này</ButtonLink>}
       />
       <Tabs tabs={tabs} />
       {c.references.length > 0 ? (

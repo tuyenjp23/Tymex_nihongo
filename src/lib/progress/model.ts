@@ -51,6 +51,8 @@ const WrongSchema = z.object({
   correctStreak: z.number().int().min(0),
   resolved: z.boolean(),
 });
+/** Điểm nói cao nhất của từng câu (khóa = id câu hội thoại + số thứ tự lượt, ví dụ "c-self-intro:2"). */
+const SpeakingSchema = z.object({ best: z.number().min(0).max(100), at: z.string(), tries: z.number().int().min(0) });
 const GameStatSchema = z.object({
   plays: z.number().int().min(0),
   best: z.number().min(0),
@@ -75,6 +77,8 @@ export const ProgressSchema = z.object({
   badges: z.record(z.string(), z.string()),
   games: z.record(z.string(), GameStatSchema),
   goals: z.object({ minutes: z.number().min(1).max(600), xp: z.number().min(10).max(5000) }),
+  /** Điểm luyện nói (mục 5): thêm sau, mặc định rỗng để dữ liệu cũ vẫn đọc được. */
+  speaking: z.record(z.string(), SpeakingSchema).default({}),
 });
 export type Progress = z.infer<typeof ProgressSchema>;
 export type QuizResultRecord = z.infer<typeof QuizSchema>;
@@ -97,6 +101,7 @@ export function emptyProgress(now: string = new Date().toISOString()): Progress 
     wrong: {},
     badges: {},
     games: {},
+    speaking: {},
     goals: { minutes: 15, xp: 100 },
   };
 }
@@ -201,6 +206,13 @@ export function recordWrongAnswers(
     }
   }
   return touch({ ...p, wrong }, now ?? new Date().toISOString());
+}
+
+/** Ghi điểm nói; giữ điểm cao nhất của mỗi câu, luôn tăng số lần thử. */
+export function recordSpeaking(p: Progress, key: string, score: number, now: string = new Date().toISOString()): Progress {
+  const cur = p.speaking[key];
+  const best = Math.max(cur?.best ?? 0, Math.round(score));
+  return touch({ ...p, speaking: { ...p.speaking, [key]: { best, at: now, tries: (cur?.tries ?? 0) + 1 } } }, now);
 }
 
 export function addQuizResult(p: Progress, q: QuizResultRecord, now?: string): Progress {
@@ -309,6 +321,11 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     const va = games[k];
     games[k] = !va ? vb : { ...(vb.lastAt > va.lastAt ? vb : va), best: Math.max(va.best, vb.best) };
   }
+  const speaking: Progress["speaking"] = { ...a.speaking };
+  for (const [k, vb] of Object.entries(b.speaking)) {
+    const va = speaking[k];
+    speaking[k] = !va ? vb : { best: Math.max(va.best, vb.best), at: vb.at > va.at ? vb.at : va.at, tries: Math.max(va.tries, vb.tries) };
+  }
   const xp = Math.max(a.xp, b.xp, Object.values(days).reduce((s, d) => s + d.xp, 0));
   const newer = a.updatedAt >= b.updatedAt ? a : b;
   return {
@@ -321,6 +338,7 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     kana,
     seen,
     lessons,
+    speaking,
     quizzes,
     wrong,
     badges,

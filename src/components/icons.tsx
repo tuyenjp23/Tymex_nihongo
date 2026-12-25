@@ -1,4 +1,5 @@
 import {
+  Mic,
   BarChart3,
   BookOpen,
   Brain,
@@ -101,6 +102,7 @@ export const ICONS = {
   blocks: Blocks,
   calc: Calculator,
   shuffle: Shuffle,
+  mic: Mic,
 } satisfies Record<string, LucideIcon>;
 
 export type IconName = keyof typeof ICONS;
