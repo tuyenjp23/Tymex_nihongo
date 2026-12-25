@@ -13,9 +13,10 @@ import { extraVocab, extraKanji, extraGrammar, extraQuestions } from "./extra.mj
 import { quizSets } from "./quiz-sets.mjs";
 import { conversations as conversationsCore } from "./conversations.mjs";
 import { conversationsBatch1 } from "./conversations-batch1.mjs";
+import { conversationsBatch2 } from "./conversations-batch2.mjs";
 
 // Gộp các lô hội thoại: mỗi lô nằm ở file riêng để dễ rà soát từng đợt; key phải duy nhất trên toàn bộ.
-const conversations = [...conversationsCore, ...conversationsBatch1];
+const conversations = [...conversationsCore, ...conversationsBatch1, ...conversationsBatch2];
 import { lessons } from "./lessons.mjs";
 import { icons } from "./icons.mjs";
 
