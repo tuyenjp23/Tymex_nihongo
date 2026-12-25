@@ -756,4 +756,58 @@ export const conversations = [
     ],
     references: [],
   },
+  {
+    key: "meeting-reschedule",
+    category: "meeting",
+    level_hint: "N4",
+    title: "Xin đổi giờ họp",
+    context: "Buổi sáng ở ナカシマ. Nguyễn cần xin trưởng nhóm Tanaka đổi cuộc họp ngày mai sang buổi chiều vì có lịch gặp khách.",
+    goal: "Nhờ đổi lịch họp một cách lịch sự, nêu lý do ngắn gọn và xác nhận lại thời gian.",
+    characters: [
+      { name: "グエン", role: "Nhân viên" },
+      { name: "田中", role: "Trưởng nhóm" },
+    ],
+    politeness: "polite",
+    lines: [
+      L("グエン", "{田中|たなか}さん、{今|いま}、{少|すこ}しよろしいでしょうか。", "Anh Tanaka, bây giờ anh có rảnh một chút không ạ?"),
+      L("田中", "はい、どうしましたか。", "Vâng, có chuyện gì vậy?"),
+      L("グエン", "{明日|あした}の{会議|かいぎ}の{時間|じかん}について、お{願|ねが}いがあります。{午後|ごご}に{変更|へんこう}していただけませんか。", "Về giờ họp ngày mai, tôi có một việc nhờ anh. Anh có thể đổi sang buổi chiều được không ạ?"),
+      L("田中", "どうしてですか。", "Sao vậy?"),
+      L("グエン", "{午前中|ごぜんちゅう}に、お{客|きゃく}{様|さま}の{所|ところ}へ{伺|うかが}う{予定|よてい}が{入|はい}ってしまいまして。", "Vì buổi sáng tôi bị xếp lịch đến gặp khách hàng."),
+      L("田中", "そうですか。{午後|ごご}の{三時|さんじ}は{大丈夫|だいじょうぶ}ですか。", "Vậy à. Ba giờ chiều có được không?"),
+      L("グエン", "はい、{大丈夫|だいじょうぶ}です。ありがとうございます。", "Vâng, được ạ. Cảm ơn anh."),
+      L("田中", "では、{皆|みな}さんに{私|わたし}から{連絡|れんらく}しておきます。", "Vậy, để tôi thông báo cho mọi người."),
+    ],
+    vocab_notes: [
+      { term: "よろしいでしょうか", reading: "よろしいでしょうか", meaning_vi: "Cách hỏi rất lịch sự \"có tiện không ạ?\" trước khi nói chuyện." },
+      { term: "お願いがあります", reading: "おねがいがあります", meaning_vi: "Mở đầu khi nhờ việc; nghe nhẹ nhàng hơn nói thẳng yêu cầu." },
+      { term: "変更", reading: "へんこう", meaning_vi: "thay đổi (lịch, nội dung)" },
+      { term: "予定", reading: "よてい", meaning_vi: "lịch trình, kế hoạch" },
+    ],
+    grammar_notes: [
+      { pattern: "〜ていただけませんか", note_vi: "Nhờ người khác làm việc gì một cách lịch sự, mức trung bình-cao; thường đi với cấp trên." },
+      { pattern: "〜てしまいまして", note_vi: "Nói lý do bất đắc dĩ một cách khiêm tốn, không đổ lỗi." },
+    ],
+    alternatives: [
+      { ja: "{申|もう}し{訳|わけ}ありませんが、{明日|あした}の{会議|かいぎ}を{午後|ごご}に{変|か}えていただけないでしょうか。", vi: "Xin lỗi anh, anh có thể đổi cuộc họp ngày mai sang buổi chiều được không ạ?", nuance_vi: "Trang trọng hơn; dùng khi người nhờ là khách hoặc cấp trên cao hơn nhiều." },
+    ],
+    other_situations: [
+      { situation_vi: "Nhờ đồng nghiệp đổi ca trực", ja: "{悪|わる}いんですが、{来週|らいしゅう}の{当番|とうばん}を{代|か}わっていただけますか。", vi: "Xin lỗi, anh/chị đổi giúp tôi trực tuần sau được không?" },
+    ],
+    drills: [
+      { prompt_vi: "Mở đầu khi muốn nhờ trưởng nhóm một việc", model_ja: "{今|いま}、{少|すこ}しよろしいでしょうか。", hint_vi: "Dùng よろしいでしょうか." },
+      { prompt_vi: "Nói lý do bị trùng lịch với gặp khách", model_ja: "お{客|きゃく}{様|さま}の{所|ところ}へ{伺|うかが}う{予定|よてい}が{入|はい}ってしまいまして。", hint_vi: "Dùng 〜てしまいまして." },
+    ],
+    roleplay: [
+      {
+        id: "t1", npc_ja: "はい、どうしましたか。", npc_vi: "Vâng, có chuyện gì vậy?",
+        options: [
+          O("お{願|ねが}いがあります。{会議|かいぎ}を{午後|ごご}に{変更|へんこう}していただけませんか。", "Tôi có một việc nhờ anh. Anh có thể đổi cuộc họp sang buổi chiều được không ạ?", "best", "Nêu việc nhờ trước rồi mới nói lý do là cách tự nhiên ở công sở.", null),
+          O("{会議|かいぎ}、{午後|ごご}にして。", "Đổi họp sang chiều đi.", "poor", "Cộc lốc và thiếu lịch sự với cấp trên; hãy dùng 〜ていただけませんか.", null),
+        ],
+      },
+    ],
+    references: [],
+    tags: [],
+  },
 ];
