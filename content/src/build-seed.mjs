@@ -11,7 +11,11 @@ import { grammar as baseGrammar } from "./grammar.mjs";
 import { passages, questions as baseQuestions } from "./questions.mjs";
 import { extraVocab, extraKanji, extraGrammar, extraQuestions } from "./extra.mjs";
 import { quizSets } from "./quiz-sets.mjs";
-import { conversations } from "./conversations.mjs";
+import { conversations as conversationsCore } from "./conversations.mjs";
+import { conversationsBatch1 } from "./conversations-batch1.mjs";
+
+// Gộp các lô hội thoại: mỗi lô nằm ở file riêng để dễ rà soát từng đợt; key phải duy nhất trên toàn bộ.
+const conversations = [...conversationsCore, ...conversationsBatch1];
 import { lessons } from "./lessons.mjs";
 import { icons } from "./icons.mjs";
 
